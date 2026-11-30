@@ -1,5 +1,35 @@
 [
  {
+  "Published (UTC)": "2026-11-30 05:05 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Illness",
+  "Source": "Food Safety News",
+  "Title": "UK authorities warn of Egyptian E. coli risk",
+  "Link": "https://www.foodsafetynews.com/2026/11/uk-authorities-warn-of-egyptian-e-coli-risk",
+  "Retrieved (UTC)": "2026-11-30 06:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-11-30 05:02 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "German testing finds Listeria more often in salmon than trout",
+  "Link": "https://www.foodsafetynews.com/2026/11/german-testing-finds-listeria-more-often-in-salmon-than-trout",
+  "Retrieved (UTC)": "2026-11-30 06:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-11-30 05:01 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "FDA increases enforcement on imports because of Salmonella, pesticides, illegal colors",
+  "Link": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-on-imports-because-of-salmonella-pesticides-illegal-colors",
+  "Retrieved (UTC)": "2026-11-30 06:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-11-27 16:16 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -57,6 +87,16 @@
   "Title": "Middle East Focus: Chocolake, dairy rankings and Saudi halal",
   "Link": "https://www.foodnavigator.com/Article/2026/11/27/middle-east-focus-chocolake-dairy-rankings-and-saudi-halal",
   "Retrieved (UTC)": "2026-11-27 07:03 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-11-26 16:42 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Who owns the recipe when AI does the inventing?",
+  "Link": "https://www.bakeryandsnacks.comundefined",
+  "Retrieved (UTC)": "2026-11-30 06:37 UTC",
   "Category": "Regulatory"
  },
  {
@@ -5567,46 +5607,6 @@
   "Title": "Coca-Cola, Pepsi lose brand value as Nongfu Spring surges",
   "Link": "https://www.foodnavigator.com/Article/2026/11/02/coca-cola-pepsi-lose-brand-value-as-nongfu-spring-surges",
   "Retrieved (UTC)": "2026-11-02 04:47 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-10-31 04:38 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "West Virginia Salmonella Outbreak Sickens 41, Source Unknown",
-  "Link": "https://foodpoisoningbulletin.com/2026/west-virginia-salmonella-outbreak-sickens-41-source-unknown",
-  "Retrieved (UTC)": "2026-10-31 16:55 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-10-31 04:17 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Wicomico River Raw Oysters Salmonella Outbreak Case Count Grows",
-  "Link": "https://foodpoisoningbulletin.com/2026/wicomico-river-raw-oysters-salmonella-outbreak-case-count-grows",
-  "Retrieved (UTC)": "2026-10-31 04:26 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-10-31 03:55 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "365 Whole Foods Ashwagandha Capsules Recalled For Salmonella",
-  "Link": "https://foodpoisoningbulletin.com/2026/365-whole-foods-ashwagandha-capsules-recalled-for-salmonella",
-  "Retrieved (UTC)": "2026-10-31 04:26 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-10-30 20:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "FDA Press Releases",
-  "Title": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
-  "Link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
-  "Retrieved (UTC)": "2026-10-31 04:26 UTC",
   "Category": "Regulatory"
  },
  {

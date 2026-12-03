@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T07:57:41+02:00",
+  "generated": "2026-12-03T10:43:23+02:00",
   "date": "2026-12-03",
   "mode": "live",
   "in_progress_week": "W49",
@@ -7,10 +7,10 @@
     "recalls_rows": 1931,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
-    "blank_field_rows": 15,
+    "blank_field_rows": 14,
     "mistiered_rows": 0,
-    "date_issue_rows": 11,
-    "lane_a_changes": 1,
+    "date_issue_rows": 10,
+    "lane_a_changes": 0,
     "proposed_deletions": 20,
     "ledger_resolved": 0,
     "asset_issues": 0
@@ -177,19 +177,6 @@
       },
       {
         "Date": "",
-        "Source": "NVWA",
-        "Company": "Veiligheidswaarschuwing Cook Kerrie mild",
-        "Product": "NVWA",
-        "Pathogen": "Salmonella",
-        "Country": "Netherlands",
-        "Tier": 1,
-        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
-        "missing": [
-          "Date"
-        ]
-      },
-      {
-        "Date": "",
         "Source": "RASFF",
         "Company": "Notification 2026.1008 Cereulide in base powder ingredient ...",
         "Product": "Notification 2026.1008",
@@ -307,17 +294,6 @@
       },
       {
         "Date": "",
-        "Source": "NVWA",
-        "Company": "Veiligheidswaarschuwing Cook Kerrie mild",
-        "Product": "NVWA",
-        "Pathogen": "Salmonella",
-        "Country": "Netherlands",
-        "Tier": 1,
-        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
-        "issue": "blank Date"
-      },
-      {
-        "Date": "",
         "Source": "RASFF",
         "Company": "Notification 2026.1008 Cereulide in base powder ingredient ...",
         "Product": "Notification 2026.1008",
@@ -343,19 +319,8 @@
   "asset_issues": [],
   "lane_a": {
     "applied": true,
-    "summary": {
-      "recover_date": 1
-    },
-    "changes": [
-      {
-        "row": 1928,
-        "field": "Date",
-        "fix": "recover_date",
-        "before": "",
-        "after": "2026-10-13",
-        "reason": "recovered Date from URL slug"
-      }
-    ]
+    "summary": {},
+    "changes": []
   },
   "lane_b": {
     "proposed_deletions": [
@@ -758,37 +723,13 @@
     "max_links": 25
   },
   "stale_reports": {
-    "weeklies": [
-      "W31",
-      "W32",
-      "W34",
-      "W35",
-      "W36",
-      "W37",
-      "W38",
-      "W39",
-      "W40",
-      "W41",
-      "W42"
-    ],
+    "weeklies": [],
     "monthlies": [
       "M07"
     ]
   },
   "rebuilt": {
-    "weeklies": [
-      "W31",
-      "W32",
-      "W34",
-      "W35",
-      "W36",
-      "W37",
-      "W38",
-      "W39",
-      "W40",
-      "W41",
-      "W42"
-    ],
+    "weeklies": [],
     "monthlies": []
   }
 }

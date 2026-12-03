@@ -3264,6 +3264,22 @@
   "Notes": "REJECTED: Claude check: fail; company mismatch; product mismatch; pathogen mismatch | fsis-lm: company mismatch | [RASFF #2026.9066; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=879276] [gemini-check 2026-10-18: skip; claude unreachable / parse failed (unknown)] [retry 2x] [claude-check 2026-10-20: pass; rasff auto-approve (official EU source, no public page to fetch)]"
  },
  {
+  "Date": "2026-10-13",
+  "Source": "NVWA",
+  "Company": "Veiligheidswaarschuwing Cook Kerrie mild",
+  "Brand": "Veiligheidswaarschuwing Cook Kerrie mild",
+  "Product": "NVWA",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella",
+  "Class": "Recall",
+  "Country": "Netherlands",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
+  "Notes": "5 days ago · Odin Groothandel waarschuwt voor Cook Kerrie mild. Het product bevat mogelijk salmonella. Gebruik de kerrie niet.  [via DDGS gap-finder, deterministic extract] [date-unknown: claude-check please verify Date] [gap-gate 2026-10-18: pending_gap → pending_gap_v1] [gemini-check 2026-10-18: skip; claude unreachable / parse failed (unknown)] [claude-check 2026-10-20: pass; pass | fsis-lm: all checks passed] [gap-gate 2026-10-20: pending_gap_v1 → pending (Claude verified, 2nd reviewer pass)] [date-fix 2026-12-03: Date was blank; recovered 2026-10-13 from URL slug]"
+ },
+ {
   "Date": "2026-10-12",
   "Source": "FSAI (IE)",
   "Company": "The Good Fish Company",
@@ -30846,22 +30862,6 @@
   "Outbreak": 0,
   "URL": "https://alerts.food.gov.uk/news-alerts/alert/FSA-PRIN-43-2026",
   "Notes": "REJECTED: http_error | 4 days ago · Food Alert, 4 September 202600:00 Sainsbury's is recalling Inspired to Cook by Sainsbury's Pitted Black Olives because Listeria monocytogenes has been found in the product.  [via DDGS gap-finder, deterministic extract] [date-unknown: claude-check please verify Date]"
- },
- {
-  "Date": "",
-  "Source": "NVWA",
-  "Company": "Veiligheidswaarschuwing Cook Kerrie mild",
-  "Brand": "Veiligheidswaarschuwing Cook Kerrie mild",
-  "Product": "NVWA",
-  "Pathogen": "Salmonella",
-  "Reason": "Salmonella",
-  "Class": "Recall",
-  "Country": "Netherlands",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
-  "Notes": "5 days ago · Odin Groothandel waarschuwt voor Cook Kerrie mild. Het product bevat mogelijk salmonella. Gebruik de kerrie niet.  [via DDGS gap-finder, deterministic extract] [date-unknown: claude-check please verify Date] [gap-gate 2026-10-18: pending_gap → pending_gap_v1] [gemini-check 2026-10-18: skip; claude unreachable / parse failed (unknown)] [claude-check 2026-10-20: pass; pass | fsis-lm: all checks passed] [gap-gate 2026-10-20: pending_gap_v1 → pending (Claude verified, 2nd reviewer pass)]"
  },
  {
   "Date": "",

@@ -1,16 +1,16 @@
 {
-  "generated": "2026-10-20T08:34:02+03:00",
-  "date": "2026-10-20",
+  "generated": "2026-12-03T07:57:41+02:00",
+  "date": "2026-12-03",
   "mode": "live",
-  "in_progress_week": "W43",
+  "in_progress_week": "W49",
   "counts": {
-    "recalls_rows": 1632,
+    "recalls_rows": 1931,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
-    "blank_field_rows": 14,
+    "blank_field_rows": 15,
     "mistiered_rows": 0,
-    "date_issue_rows": 10,
-    "lane_a_changes": 2,
+    "date_issue_rows": 11,
+    "lane_a_changes": 1,
     "proposed_deletions": 20,
     "ledger_resolved": 0,
     "asset_issues": 0
@@ -151,32 +151,6 @@
       },
       {
         "Date": "",
-        "Source": "NVWA",
-        "Company": "Veiligheidswaarschuwing Biologische brie van Jumbo | NVWA",
-        "Product": "6 days ago · Jumbo Supermarkten waarschuwt voor Jumbo Biologische brie",
-        "Pathogen": "Listeria monocytogenes",
-        "Country": "Netherlands",
-        "Tier": 1,
-        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/08/27/veiligheidswaarschuwing-biologische-brie-van-jumbo",
-        "missing": [
-          "Date"
-        ]
-      },
-      {
-        "Date": "",
-        "Source": "NVWA",
-        "Company": "Veiligheidswaarschuwing Biologische brie van PLUS | NVWA",
-        "Product": "6 days ago · PLUS waarschuwt voor Biologisch PLUS Brie",
-        "Pathogen": "Listeria monocytogenes",
-        "Country": "Netherlands",
-        "Tier": 1,
-        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/08/27/veiligheidswaarschuwing-biologische-brie-van-plus",
-        "missing": [
-          "Date"
-        ]
-      },
-      {
-        "Date": "",
         "Source": "FSA",
         "Company": "Macroom Buffalo Cheese Products",
         "Product": "Macroom ... - Alerts",
@@ -197,6 +171,45 @@
         "Country": "United Kingdom",
         "Tier": 1,
         "URL": "https://alerts.food.gov.uk/news-alerts/alert/FSA-PRIN-43-2026",
+        "missing": [
+          "Date"
+        ]
+      },
+      {
+        "Date": "",
+        "Source": "NVWA",
+        "Company": "Veiligheidswaarschuwing Cook Kerrie mild",
+        "Product": "NVWA",
+        "Pathogen": "Salmonella",
+        "Country": "Netherlands",
+        "Tier": 1,
+        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
+        "missing": [
+          "Date"
+        ]
+      },
+      {
+        "Date": "",
+        "Source": "RASFF",
+        "Company": "Notification 2026.1008 Cereulide in base powder ingredient ...",
+        "Product": "Notification 2026.1008",
+        "Pathogen": "Cereulide (B. cereus toxin)",
+        "Country": "European Union",
+        "Tier": 1,
+        "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/821744",
+        "missing": [
+          "Date"
+        ]
+      },
+      {
+        "Date": "",
+        "Source": "AESAN",
+        "Company": "Alerta por presencia de Salmonella spp. en clara de huevo ...",
+        "Product": "4 days ago · La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha tenido conocimiento a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de una notificación d",
+        "Pathogen": "Salmonella",
+        "Country": "Spain",
+        "Tier": 1,
+        "URL": "https://www.aesan.gob.es/AECOSAN/web/alertas_alimentarias/detalles/2026_74.htm",
         "missing": [
           "Date"
         ]
@@ -272,28 +285,6 @@
       },
       {
         "Date": "",
-        "Source": "NVWA",
-        "Company": "Veiligheidswaarschuwing Biologische brie van Jumbo | NVWA",
-        "Product": "6 days ago · Jumbo Supermarkten waarschuwt voor Jumbo Biologische brie",
-        "Pathogen": "Listeria monocytogenes",
-        "Country": "Netherlands",
-        "Tier": 1,
-        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/08/27/veiligheidswaarschuwing-biologische-brie-van-jumbo",
-        "issue": "blank Date"
-      },
-      {
-        "Date": "",
-        "Source": "NVWA",
-        "Company": "Veiligheidswaarschuwing Biologische brie van PLUS | NVWA",
-        "Product": "6 days ago · PLUS waarschuwt voor Biologisch PLUS Brie",
-        "Pathogen": "Listeria monocytogenes",
-        "Country": "Netherlands",
-        "Tier": 1,
-        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/08/27/veiligheidswaarschuwing-biologische-brie-van-plus",
-        "issue": "blank Date"
-      },
-      {
-        "Date": "",
         "Source": "FSA",
         "Company": "Macroom Buffalo Cheese Products",
         "Product": "Macroom ... - Alerts",
@@ -313,6 +304,39 @@
         "Tier": 1,
         "URL": "https://alerts.food.gov.uk/news-alerts/alert/FSA-PRIN-43-2026",
         "issue": "blank Date"
+      },
+      {
+        "Date": "",
+        "Source": "NVWA",
+        "Company": "Veiligheidswaarschuwing Cook Kerrie mild",
+        "Product": "NVWA",
+        "Pathogen": "Salmonella",
+        "Country": "Netherlands",
+        "Tier": 1,
+        "URL": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
+        "issue": "blank Date"
+      },
+      {
+        "Date": "",
+        "Source": "RASFF",
+        "Company": "Notification 2026.1008 Cereulide in base powder ingredient ...",
+        "Product": "Notification 2026.1008",
+        "Pathogen": "Cereulide (B. cereus toxin)",
+        "Country": "European Union",
+        "Tier": 1,
+        "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/821744",
+        "issue": "blank Date"
+      },
+      {
+        "Date": "",
+        "Source": "AESAN",
+        "Company": "Alerta por presencia de Salmonella spp. en clara de huevo ...",
+        "Product": "4 days ago · La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha tenido conocimiento a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de una notificación d",
+        "Pathogen": "Salmonella",
+        "Country": "Spain",
+        "Tier": 1,
+        "URL": "https://www.aesan.gob.es/AECOSAN/web/alertas_alimentarias/detalles/2026_74.htm",
+        "issue": "blank Date"
       }
     ]
   },
@@ -320,23 +344,15 @@
   "lane_a": {
     "applied": true,
     "summary": {
-      "recover_date": 2
+      "recover_date": 1
     },
     "changes": [
       {
-        "row": 1628,
+        "row": 1928,
         "field": "Date",
         "fix": "recover_date",
         "before": "",
-        "after": "2026-08-27",
-        "reason": "recovered Date from URL slug"
-      },
-      {
-        "row": 1629,
-        "field": "Date",
-        "fix": "recover_date",
-        "before": "",
-        "after": "2026-08-27",
+        "after": "2026-10-13",
         "reason": "recovered Date from URL slug"
       }
     ]
@@ -743,7 +759,14 @@
   },
   "stale_reports": {
     "weeklies": [
-      "W30",
+      "W31",
+      "W32",
+      "W34",
+      "W35",
+      "W36",
+      "W37",
+      "W38",
+      "W39",
       "W40",
       "W41",
       "W42"
@@ -754,7 +777,14 @@
   },
   "rebuilt": {
     "weeklies": [
-      "W30",
+      "W31",
+      "W32",
+      "W34",
+      "W35",
+      "W36",
+      "W37",
+      "W38",
+      "W39",
       "W40",
       "W41",
       "W42"

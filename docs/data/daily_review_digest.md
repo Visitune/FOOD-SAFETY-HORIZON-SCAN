@@ -1,17 +1,17 @@
-# FSIS Daily Review — 2026-10-20 (Athens)
+# FSIS Daily Review — 2026-12-03 (Athens)
 
-Mode: **live** · generated 2026-10-20T08:34:02+03:00
-Recalls rows reviewed: **1632** · in-progress week (never published): **W43**
+Mode: **live** · generated 2026-12-03T07:57:41+02:00
+Recalls rows reviewed: **1931** · in-progress week (never published): **W49**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
 - Non-specific URLs shared by different recalls: **0**
-- Rows with blank required fields: **14**
+- Rows with blank required fields: **15**
 - Mis-tiered (always-Tier-1) rows: **0**
-- Date-sanity issues: **10**
+- Date-sanity issues: **11**
 
 ## 2. Lane A — safe auto-fixes (APPLIED)
-- recover_date: **2**
+- recover_date: **1**
 
 ## 3. Lane B — proposed deletions (QUEUED, nothing deleted)
 - **[cfs_foreign_repost · high]** 2026-03-23 · MOMA Foods · Mouse contamination (physical/biological hazard) — https://www.cfs.gov.hk/english/rc/subject/files/20260323_1.pdf
@@ -82,7 +82,7 @@ Recalls rows reviewed: **1632** · in-progress week (never published): **W43**
   - id `832bcbf7df1dbcd7` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 
 ## 4. Reports flagged stale (rebuild → UPDATED masthead)
-- Weeklies: W30, W40, W41, W42
+- Weeklies: W31, W32, W34, W35, W36, W37, W38, W39, W40, W41, W42
 - Monthlies: M07
 
 ## 5. Asset / deliverable integrity

@@ -4,27 +4,55 @@
   "dashboard_url": "https://food-safety-horizon-scan.vercel.app/",
   "week_num": 42,
   "year": 2026,
-  "week_start": "2026-10-11",
+  "week_start": "2026-10-10",
   "week_end": "2026-10-15",
-  "week_start_display": "11 Oct",
+  "week_start_display": "10 Oct",
   "week_end_display": "15 Oct 2026",
-  "generated_utc": "2026-10-20T05:34:05.942064+00:00",
+  "generated_utc": "2026-12-03T05:57:51.401834+00:00",
   "stats": {
-    "total": 9,
-    "tier1": 8,
-    "outbreaks": 0,
-    "delta": 7,
-    "delta_pct": 350
+    "total": 39,
+    "tier1": 30,
+    "outbreaks": 1,
+    "delta": 36,
+    "delta_pct": 1200
   },
   "leading_pathogen": {
-    "name": "Listeria monocytogenes",
-    "cases": 5,
-    "pct": 56
+    "name": "Salmonella spp.",
+    "cases": 15,
+    "pct": 38
   },
   "ai_lead_paragraph": "",
   "top_threats": [
     {
       "rank": 1,
+      "date": "2026-10-12",
+      "pathogen": "Salmonella",
+      "pathogen_raw": "Salmonella",
+      "tier": 1,
+      "outbreak": true,
+      "company": "ESP",
+      "brand": "PRT",
+      "product": "Eggs (fresh, national production)",
+      "country": "Spain",
+      "source": "AESAN (via RASFF)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879100"
+    },
+    {
+      "rank": 2,
+      "date": "2026-10-15",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": false,
+      "company": "Origin: Czechia | Notifying: Slovakia",
+      "brand": "—",
+      "product": "Presence of Listeria monocytogenes in Beef Steak Tartare from the Czech Republic",
+      "country": "Czechia",
+      "source": "RASFF (EU)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879425"
+    },
+    {
+      "rank": 3,
       "date": "2026-10-14",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -38,7 +66,7 @@
       "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-brands-organic-cheeses-recalled-due-listeria-monocytogenes"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "date": "2026-10-14",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -52,47 +80,19 @@
       "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-centra-inspired-by-supervalu-smoked-salm"
     },
     {
-      "rank": 3,
-      "date": "2026-10-13",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": false,
-      "company": "COOPERATIVE U ENSEIGNE",
-      "brand": "Unbranded",
-      "product": "paupiette chorizo",
-      "country": "France",
-      "source": "RappelConso (FR)",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/23764/Interne"
-    },
-    {
-      "rank": 4,
-      "date": "2026-10-12",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": false,
-      "company": "The Good Fish Company",
-      "brand": "Skellig Bay Smoked Salmon Slices",
-      "product": "Skellig Bay Smoked Salmon Slices; pack size 200g",
-      "country": "Ireland",
-      "source": "FSAI (IE)",
-      "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-smoked-slamon"
-    },
-    {
       "rank": 5,
       "date": "2026-10-14",
-      "pathogen": "Escherichia coli STEC",
-      "pathogen_raw": "Escherichia coli STEC",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
       "tier": 1,
       "outbreak": false,
-      "company": "SCAMARK E.LECLERC",
-      "brand": "NOS REGIONS ONT DU TALENT",
-      "product": "tome des bauges aop (vendu au rayon coupe)",
-      "country": "France",
-      "source": "RappelConso (FR)",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/23788/Interne"
+      "company": "Origin: Ireland | Notifying: Ireland",
+      "brand": "—",
+      "product": "Listeria monocytogenes in smoked salmon",
+      "country": "Ireland",
+      "source": "RASFF (EU)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879871"
     }
   ],
-  "country_count": 4
+  "country_count": 19
 }

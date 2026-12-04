@@ -1,5 +1,105 @@
 [
  {
+  "Published (UTC)": "2026-12-04 11:49 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Call for data on plant protection products applied by drones",
+  "Link": "https://www.efsa.europa.eu/en/call/call-data-plant-protection-products-applied-drones",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-04 11:39 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "The stockpiling shift: What it means for F&B",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/04/emergency-stockpiling-what-fb-must-know",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-04 06:34 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Policy Picks: NZ dairy, fermentation and US midterms",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/04/policy-picks-nz-dairy-fermentation-and-us-midterms",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-04 05:29 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Landwash Brewery Ruby Line Raspberry Sour Ale Recalled For Bulging Cans",
+  "Link": "https://foodpoisoningbulletin.com/2026/landwash-brewery-ruby-line-raspberry-sour-ale-recalled-for-bulging-cans",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-04 05:05 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Little information included in FDA report about E. coli outbreak",
+  "Link": "https://www.foodsafetynews.com/2026/12/little-information-included-in-fda-report-about-e-coli-outbreak",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-04 05:03 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Major outbreak behind E. coli spike in Germany",
+  "Link": "https://www.foodsafetynews.com/2026/12/major-outbreak-behind-e-coli-spike-in-germany",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-03 22:47 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-03 17:51 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "What are the downsides of a more interconnected food system?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/03/food-supply-chains-more-interconnected-but-vulnerable-fao",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-03 16:11 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "FDA Press Releases",
+  "Title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+  "Link": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-03 15:38 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Wegovy recommended to treat liver disease",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-03 14:22 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -37,6 +137,16 @@
   "Title": "Nestlé reshapes global manufacturing footprint to drive growth",
   "Link": "https://www.foodnavigator.com/Article/2026/12/03/nestle-reshapes-factory-network-as-growth-categories-gain-ground",
   "Retrieved (UTC)": "2026-12-03 14:36 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-03 10:45 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
+  "Link": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
   "Category": "Regulatory"
  },
  {
@@ -358,6 +468,16 @@
   "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/la-societe-tds-france-titresdesejourfr-enjointe-de-cesser-ses-pratiques-commerciales-trompeuses",
   "Retrieved (UTC)": "2026-12-02 10:16 UTC",
   "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-02 10:00 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "News",
+  "Source": "Food Safety Magazine",
+  "Title": "FDA Researchers Identify Highly Effective Blanching Parameters for Decontaminating Sprouts",
+  "Link": "https://www.food-safety.com/articles/12065-fda-researchers-identify-highly-effective-blanching-parameters-for-decontaminating-sprouts",
+  "Retrieved (UTC)": "2026-12-04 13:07 UTC",
+  "Category": "Outbreak"
  },
  {
   "Published (UTC)": "2026-12-02 09:58 UTC",
@@ -5880,216 +6000,6 @@
   "Category": "Regulatory"
  },
  {
-  "Published (UTC)": "2026-11-04 12:40 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Brexit checks headed for scrapheap but big questions remain",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/11/04/the-new-sps-deal-has-been-agreed-in-principle-heres-everything-we-know-so-far",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 10:30 UTC",
-  "Pathogen": "Bacillus cereus",
-  "Event": "News",
-  "Source": "Food Safety Magazine",
-  "Title": "Novel Bacteriophage Shows Potential to Control Drug-Resistant Bacillus cereus in Milk, Rice, Pork",
-  "Link": "https://www.food-safety.com/articles/11992-novel-bacteriophage-shows-potential-to-control-drug-resistant-bacillus-cereus-in-milk-rice-pork",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-04 10:06 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Rupture EQUIP EHV 1-4 SUSPENSION INJECTABLE POUR EQUINS",
-  "Link": "https://www.anses.fr/fr/document/rupture-equip-ehv-1-4-suspension-injectable-equins",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 09:34 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Can science keep up with chocolate’s ambitions?",
-  "Link": "https://www.bakeryandsnacks.com/Article/2026/11/04/chocolate-innovation-can-science-match-ambition",
-  "Retrieved (UTC)": "2026-11-05 19:36 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 09:31 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Are mystery flavours just a one-pack wonder?",
-  "Link": "https://www.bakeryandsnacks.com/Article/2026/11/04/mystery-snack-flavours-can-curiosity-drive-repeat-sales",
-  "Retrieved (UTC)": "2026-11-05 19:36 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 09:27 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "The psychology of protein I: What is driving this megatrend?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/the-psychology-of-protein-i-what-is-driving-this-megatrend",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 09:27 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Décision relative à une modification administrative d’autorisation de mise à disposition sur le marché du produit biocide VIRBAC INDOREX DEFENCE SPRAY",
-  "Link": "https://www.anses.fr/fr/decisions/biocide/decision-relative-modification-administrative-dautorisation-mise-disposition-613",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 09:26 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "The psychology of protein II: Are consumers blinded to the negatives?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/the-psychology-of-protein-ii-are-consumers-blinded-to-the-negatives",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 09:17 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Barry Callebaut plots comeback after profits tumble",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/barry-callebaut-profits-fall-but-cocoa-and-chocolate-giant-targets-recovery",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 08:54 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Rice crisis: Kellogg’s changes recipes of iconic cereals",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 08:04 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Catastrophe trends: How companies and consumers are protecting themselves from supply-chain shocks",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/how-companies-and-consumers-prepare-for-supply-chain-shocks",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 05:58 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Protein on a stick: Twisted takes ‘first of its kind’ yoghurt to Woolworths",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/twisted-takes-first-of-its-kind-yoghurt-to-woolworths",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 05:54 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Protein in Asia: Where food brands can find growth",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/04/protein-in-asia-where-food-brands-can-find-growth",
-  "Retrieved (UTC)": "2026-11-04 19:26 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-04 05:05 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "UK records two raw milk outbreaks",
-  "Link": "https://www.foodsafetynews.com/2026/11/uk-records-two-raw-milk-outbreaks",
-  "Retrieved (UTC)": "2026-11-04 05:07 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-04 05:03 UTC",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Congresswoman has concerns about sale of infant formula company",
-  "Link": "https://www.foodsafetynews.com/2026/11/congresswoman-has-concerns-about-sale-of-infant-formula-company",
-  "Retrieved (UTC)": "2026-11-04 05:07 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-04 05:01 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Slovenia sees rise in E. coli but fall in Salmonella cases",
-  "Link": "https://www.foodsafetynews.com/2026/11/slovenia-sees-rise-in-e-coli-but-fall-in-salmonella-cases",
-  "Retrieved (UTC)": "2026-11-04 05:07 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-04 04:03 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "FDA Issues Safety Alert for Little Wicomico Company Oysters",
-  "Link": "https://foodpoisoningbulletin.com/2026/fda-issues-safety-alert-for-little-wicomico-company-oysters",
-  "Retrieved (UTC)": "2026-11-04 05:07 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-03 16:24 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Inside Nestlé’s brand-building machine",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/03/how-nestle-builds-billion-dollar-brands",
-  "Retrieved (UTC)": "2026-11-03 19:10 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-03 16:00 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "139th Plenary meeting of the Panel on Plant Protection Products and their Residues (PPR)",
-  "Link": "https://www.efsa.europa.eu/en/events/139th-plenary-meeting-panel-plant-protection-products-and-their-residues-ppr",
-  "Retrieved (UTC)": "2026-11-04 05:07 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-03 15:16 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "AMENDE TRANSACTIONNELLE de 50 191€ à l'encontre de la société MA BOUTIQUE AU NATUREL exploitant le site internet www.onatera.com",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-transactionnelle-de-50-191eur-lencontre-de-la-societe-ma-boutique-au-naturel-exploitant",
-  "Retrieved (UTC)": "2026-11-03 19:10 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-03T05:01:00Z",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "Woman’s compensation doubled after drinking contaminated beer",
-  "Link": "https://www.foodsafetynews.com/2026/11/womans-compensation-doubled-after-drinking-contaminated-beer/",
-  "Retrieved (UTC)": "2026-11-03T20:32:45Z",
-  "Category": ""
- },
- {
   "Published (UTC)": "2026-11-04T01:54:10Z",
   "Pathogen": "",
   "Event": "Recall",
@@ -6567,6 +6477,46 @@
   "Title": "Granola recalled because of undeclared peanuts",
   "Link": "https://www.foodsafetynews.com/2026/12/granola-recalled-because-of-undeclared-peanuts/",
   "Retrieved (UTC)": "2026-12-03T00:12:29Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-03T05:03:00Z",
+  "Pathogen": "",
+  "Event": "Alert",
+  "Source": "Food Safety News",
+  "Title": "Iceland told to improve food information controls",
+  "Link": "https://www.foodsafetynews.com/2026/12/iceland-told-to-improve-food-information-controls/",
+  "Retrieved (UTC)": "2026-12-03T16:42:53Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-03T04:20:32Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "92 tons of chicken Vienna sausages recalled because of ingredient from China",
+  "Link": "https://www.foodsafetynews.com/2026/12/92-tons-of-chicken-vienna-sausages-recalled-because-of-ingredient-from-china/",
+  "Retrieved (UTC)": "2026-12-03T16:42:53Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-03T03:06:36Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Fudge recalled because of undeclared walnuts",
+  "Link": "https://www.foodsafetynews.com/2026/12/fudge-recalled-because-of-undeclared-walnuts/",
+  "Retrieved (UTC)": "2026-12-03T16:42:53Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-03T17:36:33Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Century Packing Recalls 184,175 Pounds of Chicken Vienna Sausage Sold in Maryland Stores and Served in Missouri and Texas Prisons: The Chicken Powder Came From a Plant in China Not Allowed to Export P",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/century-packing-recalls-184175-pounds-of-chicken-vienna-sausage-sold-in-maryland-stores-and-served-in-missouri-and-texas-prisons-the-chicken-powder-came-from-a-plant-in-china-not-allowed-to-export-p/",
+  "Retrieved (UTC)": "2026-12-03T17:46:07Z",
   "Category": ""
  }
 ]

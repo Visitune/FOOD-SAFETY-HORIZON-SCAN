@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-03T10:43:23+02:00",
-  "date": "2026-12-03",
+  "generated": "2026-12-04T08:38:03+02:00",
+  "date": "2026-12-04",
   "mode": "live",
-  "in_progress_week": "W49",
+  "in_progress_week": "W50",
   "counts": {
-    "recalls_rows": 1931,
+    "recalls_rows": 1947,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
-    "blank_field_rows": 14,
+    "blank_field_rows": 15,
     "mistiered_rows": 0,
     "date_issue_rows": 10,
     "lane_a_changes": 0,
@@ -19,6 +19,19 @@
     "duplicate_urls": [],
     "shared_nonspecific_urls": [],
     "blank_fields": [
+      {
+        "Date": "2026-11-30",
+        "Source": "RappelConso (FR)",
+        "Company": "Bialetti",
+        "Product": "perfetto moka nocciola - multipack perfetto moka nocciola",
+        "Pathogen": "",
+        "Country": "France",
+        "Tier": 3,
+        "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+        "missing": [
+          "Pathogen"
+        ]
+      },
       {
         "Date": "2026-09-02",
         "Source": "RappelConso (FR)",

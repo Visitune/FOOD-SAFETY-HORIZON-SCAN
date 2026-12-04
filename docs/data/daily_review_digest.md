@@ -1,12 +1,12 @@
-# FSIS Daily Review — 2026-12-03 (Athens)
+# FSIS Daily Review — 2026-12-04 (Athens)
 
-Mode: **live** · generated 2026-12-03T10:43:23+02:00
-Recalls rows reviewed: **1931** · in-progress week (never published): **W49**
+Mode: **live** · generated 2026-12-04T08:38:03+02:00
+Recalls rows reviewed: **1947** · in-progress week (never published): **W50**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
 - Non-specific URLs shared by different recalls: **0**
-- Rows with blank required fields: **14**
+- Rows with blank required fields: **15**
 - Mis-tiered (always-Tier-1) rows: **0**
 - Date-sanity issues: **10**
 

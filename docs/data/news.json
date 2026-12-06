@@ -1,5 +1,15 @@
 [
  {
+  "Published (UTC)": "2026-12-06 03:41 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Cheese recalled in Canada because of positive test for Listeria",
+  "Link": "https://www.foodsafetynews.com/2026/12/cheese-recalled-in-canada-because-of-positive-test-for-listeria",
+  "Retrieved (UTC)": "2026-12-06 06:09 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-05 05:37 UTC",
   "Pathogen": "Listeria monocytogenes",
   "Event": "Recall",
@@ -5637,46 +5647,6 @@
   "Title": "Pringles prices: Who’s paying through the tube?",
   "Link": "https://www.bakeryandsnacks.com/Article/2026/11/06/pringles-index-why-snack-prices-vary-across-30-markets",
   "Retrieved (UTC)": "2026-11-06 18:57 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-06 05:54 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Start-up Spotlight: Protein yoghurt, Bezos grant winners and GFTAs",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/06/start-up-spotlight-protein-yoghurt-bezos-grant-winners-and-gftas",
-  "Retrieved (UTC)": "2026-11-06 18:57 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-06 05:20 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Evergreen Fresh Broccoli Sprouts Salmonella Outbreak Ends",
-  "Link": "https://foodpoisoningbulletin.com/2026/evergreen-fresh-broccoli-sprouts-salmonella-outbreak-ends",
-  "Retrieved (UTC)": "2026-11-06 05:27 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-05 22:30 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "FDA Press Releases",
-  "Title": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
-  "Link": "http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
-  "Retrieved (UTC)": "2026-11-06 05:27 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-05 22:12 UTC",
-  "Pathogen": "",
-  "Event": "Recall",
-  "Source": "Food Navigator",
-  "Title": "Once Upon A Farm recall raises wider questions about toddler snack safety",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/05/once-upon-a-farms-soft-baked-snack-bar-recall-raises-questions",
-  "Retrieved (UTC)": "2026-11-06 05:27 UTC",
   "Category": "Regulatory"
  },
  {

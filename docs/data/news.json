@@ -1,5 +1,35 @@
 [
  {
+  "Published (UTC)": "2026-12-09 09:20 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Agence immobilière ACTION 90 (Belfort) : transaction pénale de 4 000 € pour défaut d'information",
+  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/agence-immobiliere-action-90-belfort-transaction-penale-de-4-000-eur-pour-defaut-dinformation",
+  "Retrieved (UTC)": "2026-12-09 10:00 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-09 01:34 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Iran war fallout: 10 stories that shaped the global food sector this year",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/09/a-look-back-our-top-10-stories-on-the-iran-war-this-year",
+  "Retrieved (UTC)": "2026-12-09 10:00 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-09 01:33 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "2025–26 review II: Five forces reshaping the food operating landscape",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/09/202526-review-ii-five-forces-reshaping-the-food-operating-landscape",
+  "Retrieved (UTC)": "2026-12-09 10:00 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-08 17:11 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -5838,86 +5868,6 @@
   "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.10327",
   "Retrieved (UTC)": "2026-11-09 21:59 UTC",
   "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-09 10:00 UTC",
-  "Pathogen": "Bacillus cereus",
-  "Event": "News",
-  "Source": "Food Safety Magazine",
-  "Title": "Study Shows Bacillus cereus Persists on Bakery Food-Contact Surfaces After Sanitation, Describes Biofilms’ Influence",
-  "Link": "https://www.food-safety.com/articles/11998-study-shows-bacillus-cereus-persists-on-bakery-food-contact-surfaces-after-sanitation-describes-biofilms-influence",
-  "Retrieved (UTC)": "2026-11-09 21:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-09 09:33 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "US midterms: Should European bakers build or ship?",
-  "Link": "https://www.bakeryandsnacks.com/Article/2026/11/09/us-bakery-investment-how-tariffs-affect-european-bakers",
-  "Retrieved (UTC)": "2026-11-09 21:59 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-09 08:50 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Saffron squeeze: How the war in Iran is hitting ‘red gold’",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/09/saffron-trade-impacted-by-iran-war",
-  "Retrieved (UTC)": "2026-11-09 21:59 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-09 08:16 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "What does the midterms result mean for F&B outside of the US?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/09/how-us-midterms-could-reshape-food",
-  "Retrieved (UTC)": "2026-11-09 21:59 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-09 05:05 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "Publisher's Platform: FDA scientists map which Salinas Valley farms sit downstream of the cows",
-  "Link": "https://www.foodsafetynews.com/2026/11/publishers-platform-fda-scientists-map-which-salinas-valley-farms-sit-downstream-of-the-cows",
-  "Retrieved (UTC)": "2026-11-09 21:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-09 05:02 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "FDA finds Listeria on surfaces at California salsa maker",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-finds-listeria-on-surfaces-at-california-salsa-maker",
-  "Retrieved (UTC)": "2026-11-09 21:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-09 03:29 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Premium K-spirits: CJ CheilJedang takes new soju brand to US",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/09/cj-cheiljedang-takes-premium-korean-spirits-brand-jari-to-us",
-  "Retrieved (UTC)": "2026-11-09 04:57 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-08 23:13 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Safety News",
-  "Title": "Biscuit sandwiches recalled because of Listeria risk",
-  "Link": "https://www.foodsafetynews.com/2026/11/biscuit-sandwiches-recalled-because-of-listeria-risk",
-  "Retrieved (UTC)": "2026-11-09 04:57 UTC",
-  "Category": "Outbreak"
  },
  {
   "Published (UTC)": "2026-11-09T05:03:00Z",

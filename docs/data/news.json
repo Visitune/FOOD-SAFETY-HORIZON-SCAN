@@ -1,5 +1,215 @@
 [
  {
+  "Published (UTC)": "2026-12-11 05:01 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "EU reports rise in Campylobacter and E. coli infections",
+  "Link": "https://www.foodsafetynews.com/2026/12/eu-reports-rise-in-campylobacter-and-e-coli-infections",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-11 03:09 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Healthier Choices: GLP-1 in APAC, gram creamer and protein psychology",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/11/healthier-choices-glp-1-in-apac-gram-creamer-and-protein-psychology",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-11 00:13 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Proposed ultra-processed food definition could trigger wider policy implications",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/11/how-could-the-proposed-ultra-processed-food-definition-shape-policy",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 17:10 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "PepsiCo uses sound to assess soil health for regenerative agriculture",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/pepsico-uses-sound-to-assess-regenerative-agriculture-soil-health",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 16:18 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Ferrero and Warner Bros give Kinder a magical makeover",
+  "Link": "https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 13:16 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "EU proposes ban on cages for poultry",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 12:59 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Surveillance of West Nile virus infections in humans and animals in Europe, monthly report – data submitted up to 2 December 2026",
+  "Link": "https://www.efsa.europa.eu/en/efsajournal/pub/11092",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 12:56 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Food and beverage braces for a decade of change",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 12:34 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "UK food exports fall to lowest level on record",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/uk-food-exports-hit-record-low",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 12:00 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Dénominations commerciales des produits de la pêche et de l’aquaculture",
+  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/denominations-commerciales-des-produits-de-la-peche-et-de-laquaculture",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 11:41 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "SNAP participation plummets, forcing CPG and retailers to rethink strategy",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 11:36 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Campbell’s earnings beat masks ongoing CPG industry pressures",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/campbells-q1-earnings-beat-amid-cost-and-sales-pressures",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 11:25 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "FDA Issues Safety Alert For Little Wicomico Raw Oysters",
+  "Link": "https://foodpoisoningbulletin.com/2026/fda-issues-safety-alert-for-little-wicomico-raw-oysters",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-10 10:05 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Safety Magazine",
+  "Title": "EU Foodborne Illness Data for 2025 Shows Salmonella in Eggs Remains a Leading Cause of Outbreaks",
+  "Link": "https://www.food-safety.com/articles/12088-eu-foodborne-illness-data-for-2025-shows-salmonella-in-eggs-remains-a-leading-cause-of-outbreaks",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-10 09:57 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
+  "Link": "https://www.efsa.europa.eu/en/news/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 09:57 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "The European Union One Health 2025 Zoonoses Report",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.11291",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 09:37 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Nestlé confirms hackers stole sensitive data in cyberattack",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 08:45 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Champagne : connaître le langage des étiquettes",
+  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/champagne-connaitre-le-langage-des-etiquettes",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 08:35 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Présentation et étiquetage en linéaires des vins et spiritueux",
+  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/presentation-et-etiquetage-en-lineaires-des-vins-et-spiritueux",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 08:30 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Étiquetage des vins : savoir lire les étiquettes",
+  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/etiquetage-des-vins-savoir-lire-les-etiquettes",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-10 04:32 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Le Fromage au Village Fleurs d’ail Recalled For Possible Listeria",
+  "Link": "https://foodpoisoningbulletin.com/2026/le-fromage-au-village-fleurs-dail-recalled-for-possible-listeria",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-09 18:06 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -27,6 +237,36 @@
   "Title": "Mars and Nestlé join forces to reinvent flexible packaging",
   "Link": "https://www.confectionerynews.com/Article/2026/12/09/mars-and-nestle-team-up-to-tackle-flexible-plastic-packaging",
   "Retrieved (UTC)": "2026-12-10 02:31 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-09 14:47 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Assessing Positive Animal Welfare through choice tests: An extensive literature review of methodological validity and species preferences",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11420",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-09 14:46 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "TKplate 2.0: Integrating physiologically-based kinetic and physiologically-based kinetic-dynamic models and machine learning models for risk assessment of single and multiple chemicals and biological stressors in animal species",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11478",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-09 14:44 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Safety evaluation of a food enzyme containing endo-polygalacturonase, pectinesterase, pectin lyase and arabinan endo-1,5-α-l-arabinanase activities from the non-genetically modified Aspergillus niger strain CICC2214",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.10901",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
   "Category": "Regulatory"
  },
  {
@@ -97,6 +337,16 @@
   "Title": "What will Britain’s new snack rules cost?",
   "Link": "https://www.bakeryandsnacks.com/Article/2026/12/09/uk-hfss-update-the-cost-of-changing-nutrition-scores",
   "Retrieved (UTC)": "2026-12-10 02:31 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-09 07:00 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Inside SlimFast’s reinvention",
+  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/09/how-supreme-is-reinventing-slimfast-beyond-weight-loss",
+  "Retrieved (UTC)": "2026-12-11 05:25 UTC",
   "Category": "Regulatory"
  },
  {
@@ -5190,586 +5440,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-11 05:24 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Everything Sprouts E. coli and Salmonella Outbreak Ends",
-  "Link": "https://foodpoisoningbulletin.com/2026/everything-sprouts-e-coli-and-salmonella-outbreak-ends",
-  "Retrieved (UTC)": "2026-11-11 19:18 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-11 05:03 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "UK Salmonella outbreak captures public’s attention",
-  "Link": "https://www.foodsafetynews.com/2026/11/uk-salmonella-outbreak-captures-publics-attention",
-  "Retrieved (UTC)": "2026-11-11 19:18 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-11 04:53 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "One death reported in relation to pumpkin patch outbreak in California",
-  "Link": "https://www.foodsafetynews.com/2026/11/one-death-reported-in-relation-to-pumpkin-patch-outbreak-in-california",
-  "Retrieved (UTC)": "2026-11-11 04:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-11 04:50 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Family Farmstead Raw Cheddar Cheese Recalled For Listeria",
-  "Link": "https://foodpoisoningbulletin.com/2026/family-farmstead-raw-cheddar-cheese-recalled-for-listeria",
-  "Retrieved (UTC)": "2026-11-11 04:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-11 04:23 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Baby goat found to be cause of E. coli outbreak",
-  "Link": "https://www.foodsafetynews.com/2026/11/baby-goat-found-to-be-cause-of-e-coli-outbreak",
-  "Retrieved (UTC)": "2026-11-11 04:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-10 21:51 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "General Mills restructures into three segments",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/general-mills-reorganizes-and-names-new-leadership-in-restructured-company",
-  "Retrieved (UTC)": "2026-11-11 04:59 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 18:03 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "The cost of conflict: Food supply chains under pressure",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/global-conflict-impact-on-food-industry",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 17:50 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Caged farming for eggs is being banned in Europe – could an EU-wide ban be on the horizon?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/caged-farming-bans-in-europe-overview",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 17:50 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Grocery prices jump in October as food affordability remains political flashpoint",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 16:31 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Quality Street scraps paper tubs... for now",
-  "Link": "https://www.confectionerynews.com/Article/2026/11/10/nestle-scraps-quality-street-paper-tubs-but-does-not-rule-out-return",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 15:14 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 240 000 € prononcée à l’encontre de la société FRANCE ELEVATEUR (numéro de SIRET : 47899939400024)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-240-000-eur-prononcee-lencontre-de-la-societe-france-elevateur-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 15:13 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 210 000 € prononcée à l’encontre de la société CRAM (numéro de SIRET : 78821266000013)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-210-000-eur-prononcee-lencontre-de-la-societe-cram-numero-de-siret-78821266000013",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 15:12 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 138 000 € prononcée à l’encontre de la société DISTRIVERT (numéro de SIRET : 44533023600016)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-138-000-eur-prononcee-lencontre-de-la-societe-distrivert-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 15:11 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 52 000 € prononcée à l’encontre de la société CAF REICHSHOFFEN (numéro de SIRET : 89347625900021)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-52-000-eur-prononcee-lencontre-de-la-societe-caf-reichshoffen-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 15:08 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 4 000 € prononcée à l’encontre de la société KONICA MINOLTA BUSINESS SOLUTIONS CENTRE LOIRE (numéro de SIRET : 56372037400849)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-4-000-eur-prononcee-lencontre-de-la-societe-konica-minolta-business-solutions-centre",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:59 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 81 000 € prononcée à l’encontre de la société ANTEA France (numéro de SIRET : 39320673500598)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-81-000-eur-prononcee-lencontre-de-la-societe-antea-france-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:57 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Rupture AVIPRO AE SUSPENSION POUR ADMINISTRATION DANS L’EAU DE BOISSON DES POULES",
-  "Link": "https://www.anses.fr/fr/document/rupture-avipro-ae-suspension-administration-leau-boisson-poules",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:57 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 8 000 € prononcée à l’encontre de la société TRANSPORTS LE TORC’H (numéro de SIRET : 87150061700067)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-8-000-eur-prononcee-lencontre-de-la-societe-transports-le-torch-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:56 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 43 000 € prononcée à l’encontre de la société BYMYCAR COTE D'AZUR (numéro de SIRET : 05680129300129)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-43-000-eur-prononcee-lencontre-de-la-societe-bymycar-cote-dazur-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:55 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 2 000 € prononcée à l’encontre de la société GROUPE SERVICES FRANCE (numéro de SIRET : 77567529100428)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-2-000-eur-prononcee-lencontre-de-la-societe-groupe-services-france-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:54 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 2 000 € prononcée à l’encontre de la société MALHERBE SUD (numéro de SIRET : 50149682200054)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-2-000-eur-prononcee-lencontre-de-la-societe-malherbe-sud-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:53 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 44 000 € prononcée à l’encontre de la société SISLEY INDUSTRIE (numéro de SIRET : 45098234300011)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-44-000-eur-prononcee-lencontre-de-la-societe-sisley-industrie-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:52 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 56 000 € prononcée à l’encontre de la société PARAGON IDENTIFICATION (numéro de SIRET : 43181558800014)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-56-000-eur-prononcee-lencontre-de-la-societe-paragon-identification-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:50 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 22 000 € prononcée à l’encontre de la société SODECO (numéro de SIRET : 99903120600017)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-22-000-eur-prononcee-lencontre-de-la-societe-sodeco-numero-de-siret-99903120600017",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:49 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 75 000 € prononcée à l’encontre de la société SARENS FRANCE (numéro de SIRET : 42178340800113)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-75-000-eur-prononcee-lencontre-de-la-societe-sarens-france-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:48 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 6 000 € prononcée à l’encontre de la société MDA (numéro de SIRET : 49332030300016)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-6-000-eur-prononcee-lencontre-de-la-societe-mda-numero-de-siret-49332030300016",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:41 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Rupture BUPRELAB 0,3 MG/ML SOLUTION INJECTABLE POUR CHIENS ET CHATS",
-  "Link": "https://www.anses.fr/fr/document/rupture-buprelab-03-mgml-solution-injectable-chiens-chats",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:39 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 34 000 € prononcée à l’encontre de la société LISI AUTOMOTIVE FORMER (numéro de SIRET : 32262470100221)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-34-000-eur-prononcee-lencontre-de-la-societe-lisi-automotive-former-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:38 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 28 000 € prononcée à l’encontre de la société BIOGROUP BOURGOGNE-FRANCHE-COMTE (numéro de SIRET : 71282108100379)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-28-000-eur-prononcee-lencontre-de-la-societe-biogroup-bourgogne-franche-comte-numero",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:37 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 4 000 € prononcée à l’encontre de la société EURALIS NORMANDIE (numéro de SIRET : 77563786100078)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-4-000-eur-prononcee-lencontre-de-la-societe-euralis-normandie-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:35 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 3 000 € prononcée à l’encontre de la SOCIETE NOUVELLE TRANSPORTS BOUHALLIER (numéro de SIRET : 79335278200031)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-3-000-eur-prononcee-lencontre-de-la-societe-nouvelle-transports-bouhallier-numero-de",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:34 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 7 000 € prononcée à l’encontre de la société KOESIO NORD OUEST (numéro de SIRET : 45004107400045)",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-7-000-eur-prononcee-lencontre-de-la-societe-koesio-nord-ouest-numero-de-siret",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:33 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Rupture BUPREDINE MULTIDOSE 0,3 MG/ML SOLUTION INJECTABLE POUR CHIENS, CHATS ET CHEVAUX",
-  "Link": "https://www.anses.fr/fr/document/rupture-bupredine-multidose-03-mgml-solution-injectable-chiens-chats-chevaux",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:27 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Rupture BUPRECARE 0,3 MG/ML SOLUTION INJECTABLE POUR CHIENS ET CHATS",
-  "Link": "https://www.anses.fr/fr/document/rupture-buprecare-03-mgml-solution-injectable-chiens-chats",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:23 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Rupture VETERGESIC MULTIDOSE 0,3 MG/ML SOLUTION INJECTABLE POUR CHIENS ET CHATS",
-  "Link": "https://www.anses.fr/fr/document/rupture-vetergesic-multidose-03-mgml-solution-injectable-chiens-chats",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:15 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Product data is critical to consumer trust in AI shopping",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/how-brands-can-improve-trust-in-agentic-commerce",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:14 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Hain Celestial’s portfolio reset faces test as sales continue to slide",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/hain-celestial-q1-results-margin-gains-sales-decline",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:12 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Consumers spend more for fewer groceries, raising the stakes for brands",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/why-food-brands-must-earn-their-place-in-consumers-increasingly-selective-baskets",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 14:10 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Just Ice Tea takes on energy drink segment with high-caffeine tea",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/just-ice-tea-targets-energy-drinks-with-awaken-cold-brew-tea",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 13:13 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "7 confectionery trends set to dominate 2027",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/7-confectionery-trends-set-to-dominate-2027",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 13:08 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Actualisation rupture POULVAC ENCEPHALO LYOPHILISAT POUR ADMINISTRATION DANS L'EAU DE BOISSON POUR POULES -",
-  "Link": "https://www.anses.fr/fr/document/actualisation-rupture-poulvac-encephalo-lyophilisat-administration-leau-boisson-poules",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 13:00 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Mars invest £161M into Leicestershire factory",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/11/10/mars-pumps-161m-into-melton-mowbray-factory",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 09:33 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Chef de l'unité toxicologie des contaminants (H/F)",
-  "Link": "https://www.anses.fr/fr/rejoignez-nous/offre-emploi/chef-lunite-toxicologie-contaminants-hf",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 08:49 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "What ingredient innovators are betting on next",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/how-ingredients-are-reshaping-food-innovation",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 06:21 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Fermentation’s regulatory roadblock: When can next-gen functional foods be unlocked?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/fermentations-regulatory-roadblock",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 06:18 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Brand New: Coca-Cola, Nestle and Nongfu Spring",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/10/brand-new-coca-cola-nestle-and-nongfu-spring",
-  "Retrieved (UTC)": "2026-11-10 19:24 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "CDC declares end to outbreak traced to sprouts; FDA still refuses to name seed supplier",
-  "Link": "https://www.foodsafetynews.com/2026/11/cdc-declares-end-to-outbreak-traced-to-sprouts-fda-still-refuses-to-name-seed-supplier",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: AMM après réexamen communautaire SA - POLYVERSUM",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-amm-apres-reexamen-communautaire-sa-polyversum",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Changement de composition non significatif (mineur) d'un produit phytopharmaceutique - PRIAXOR EC",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-changement-composition-non-significatif-86",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Autorisation de mise sur le marché d'un produit générique d'un produit phytopharmaceutique - VINKENO",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-autorisation-mise-marche-dun-produit-172",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Ajout de nouveaux emballages à un produit phytopharmaceutique - MESOIODOSTAR 30 WG",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-ajout-nouveaux-emballages-produit-54",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Autorisation de mise sur le marché d'un produit générique d'un produit phytopharmaceutique - CLAYTON GATSO EC",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-autorisation-mise-marche-dun-produit-171",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Changement de composition non significatif (mineur) d'un produit phytopharmaceutique - FORCE 20 CS",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-changement-composition-non-significatif-85",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Changement de composition non significatif (mineur) d'un produit phytopharmaceutique - PRIAXOR EC",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-changement-composition-non-significatif-84",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Autorisation de mise sur le marché d'un produit phytopharmaceutique - PARTENOPE 800",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-autorisation-mise-marche-dun-produit-170",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Autorisation de mise sur le marché d'un produit générique d'un produit phytopharmaceutique - SCOTIA",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-autorisation-mise-marche-dun-produit-169",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-10 05:02 UTC",
-  "Pathogen": "Norovirus",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Multiple norovirus outbreaks sickened 270 over two weeks",
-  "Link": "https://www.foodsafetynews.com/2026/11/multiple-norovirus-outbreaks-sickened-270-over-two-weeks",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-10 04:07 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Fresh To You Sausage Biscuit Sandwiches Recalled For Listeria",
-  "Link": "https://foodpoisoningbulletin.com/2026/fresh-to-you-sausage-biscuit-sandwiches-recalled-for-listeria",
-  "Retrieved (UTC)": "2026-11-10 06:14 UTC",
-  "Category": "Outbreak"
- },
- {
   "Published (UTC)": "2026-11-13T05:05:00Z",
   "Pathogen": "",
   "Event": "Outbreak",
@@ -6357,6 +6027,56 @@
   "Title": "EU countries flag wide range of non-compliant food in October",
   "Link": "https://www.foodsafetynews.com/2026/12/eu-countries-flag-wide-range-of-non-compliant-food-in-october/",
   "Retrieved (UTC)": "2026-12-09T15:15:55Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-10T05:05:00Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "FDA fails to post link to outbreak Executive Summary",
+  "Link": "https://www.foodsafetynews.com/2026/12/fda-fails-to-post-link-to-outbreak-executive-summary/",
+  "Retrieved (UTC)": "2026-12-10T05:07:08Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-10T05:03:00Z",
+  "Pathogen": "Escherichia coli (generic)",
+  "Event": "Research",
+  "Source": "Food Safety News",
+  "Title": "Egypt responds to UK report on E. coli infections",
+  "Link": "https://www.foodsafetynews.com/2026/12/egypt-responds-to-uk-report-on-e-coli-infections/",
+  "Retrieved (UTC)": "2026-12-10T05:07:08Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-10T05:01:00Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Supplement testing finds no Salmonella after outbreak",
+  "Link": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak/",
+  "Retrieved (UTC)": "2026-12-10T05:07:08Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-10T16:17:08Z",
+  "Pathogen": "Escherichia coli (generic)",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "FDA Posted Its Closing Report on the Alfalfa Sprout Outbreak. Its Own June Samples Found the Outbreak E. coli at a Sprout Grower Before CDC Had a Cluster, the Public Heard 44 Days Later, and Every Com",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fda-posted-its-closing-report-on-the-alfalfa-sprout-outbreak-its-own-june-samples-found-the-outbreak-e-coli-at-a-sprout-grower-before-cdc-had-a-cluster-the-public-heard-44-days-later-and/",
+  "Retrieved (UTC)": "2026-12-10T17:06:37Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-10T16:12:54Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "FDA Says the Salmonella Javiana Outbreak Has Ended at 80 Sick. Six Weeks on the Table, a Traceback, an Inspection and Sampling, and No Food Was Ever Named. What to Know.",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fda-says-the-salmonella-javiana-outbreak-has-ended-at-80-sick-six-weeks-on-the-table-a-traceback-an-inspection-and-sampling-and-no-food-was-ever-named-what-to-know/",
+  "Retrieved (UTC)": "2026-12-10T17:06:37Z",
   "Category": ""
  }
 ]

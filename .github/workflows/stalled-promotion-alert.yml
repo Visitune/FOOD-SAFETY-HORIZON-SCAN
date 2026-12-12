@@ -1,0 +1,46 @@
+name: Stalled Promotion Alert
+
+# Silent-failure guard: if the daily update commits keep saying "+0 approved"
+# while Pending is non-empty, the final reviewer (reviewer 2) is not running.
+# Opens (or comments on) a GitHub issue. Never touches data.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 8 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 200
+      - name: Detect repeated "+0 approved" with non-empty Pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+          THRESHOLD: "3"
+        run: |
+          set -e
+          # Latest daily-update subjects, newest first; stop at the first one that approved something.
+          STALLED=0; LAST=""
+          while IFS= read -r subj; do
+            if echo "$subj" | grep -qE '\+0 approved, [1-9][0-9]* pending'; then
+              STALLED=$((STALLED+1)); [ -z "$LAST" ] && LAST="$subj"
+            else
+              break
+            fi
+          done < <(git log --format=%s --grep='FSIS daily update' -n 20)
+          echo "consecutive stalled daily updates: $STALLED"
+          if [ "$STALLED" -ge "$THRESHOLD" ]; then
+            BODY="The last $STALLED daily updates reported '+0 approved' with Pending not empty (latest: $LAST). Reviewer 2 (FSIS-LM Reviewer / OpenRouter / Claude) is probably failing. See merge_master.promote_approved (incident 24-28 July 2026). Check the latest runs of fsis-lm-reviewer.yml."
+            N=$(gh issue list --state open --search 'Stalled promotion in:title' --json number --jq '.[0].number // empty')
+            if [ -n "$N" ]; then gh issue comment "$N" --body "$BODY"
+            else gh issue create --title "Stalled promotion: +0 approved with non-empty Pending" --body "$BODY"; fi
+            echo "::error::$BODY"; exit 1
+          fi

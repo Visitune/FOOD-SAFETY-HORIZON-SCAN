@@ -30,12 +30,12 @@ jobs:
           # Latest daily-update subjects, newest first; stop at the first one that approved something.
           STALLED=0; LAST=""
           while IFS= read -r subj; do
-            if echo "$subj" | grep -qE '\+0 approved, [1-9][0-9]* pending'; then
-              STALLED=$((STALLED+1)); [ -z "$LAST" ] && LAST="$subj"
-            else
+            if echo "$subj" | grep -qE '\(\+[1-9][0-9]* promoted'; then
               break
+            elif echo "$subj" | grep -qE '\+0 approved, [1-9][0-9]* pending'; then
+              STALLED=$((STALLED+1)); [ -z "$LAST" ] && LAST="$subj"
             fi
-          done < <(git log --format=%s --grep='FSIS daily update' -n 20)
+          done < <(git log --format=%s -E --grep='FSIS daily update|FSIS Claude check' -n 30)
           echo "consecutive stalled daily updates: $STALLED"
           if [ "$STALLED" -ge "$THRESHOLD" ]; then
             BODY="The last $STALLED daily updates reported '+0 approved' with Pending not empty (latest: $LAST). Reviewer 2 (FSIS-LM Reviewer / OpenRouter / Claude) is probably failing. See merge_master.promote_approved (incident 24-28 July 2026). Check the latest runs of fsis-lm-reviewer.yml."

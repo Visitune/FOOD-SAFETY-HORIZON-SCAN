@@ -90,7 +90,7 @@ jobs:
       - name: Download tier-classifier model
         uses: dawidd6/action-download-artifact@v9
         with:
-          workflow: ${{ inputs.tier_training_workflow }}
+          workflow: ${{ inputs.tier_training_workflow || 'train-tier-classifier.yml' }}
           workflow_conclusion: success
           name_is_regexp: true
           name: tier-classifier-\d{4}-\d{2}-\d{2}
@@ -100,7 +100,7 @@ jobs:
       - name: Download promote-classifier model
         uses: dawidd6/action-download-artifact@v9
         with:
-          workflow: ${{ inputs.promote_training_workflow }}
+          workflow: ${{ inputs.promote_training_workflow || 'train-promote-classifier.yml' }}
           workflow_conclusion: success
           name_is_regexp: true
           name: promote-classifier-\d{4}-\d{2}-\d{2}
@@ -670,18 +670,18 @@ jobs:
       - name: Run reviewer (FSIS-LM brain)
         env:
           FSIS_LM_REVIEWER: "1"
-          FSIS_LM_REJECT_THRESHOLD: ${{ inputs.reject_threshold }}
+          FSIS_LM_REJECT_THRESHOLD: ${{ inputs.reject_threshold || '0.60' }}
           FSIS_LM_TIER_DIR: tools/fsis-lm/tier-classifier-v1
           FSIS_LM_PROMOTE_DIR: tools/fsis-lm/promote-classifier-v1
-          CLAUDE_CHECK_SKIP_DAYS: ${{ inputs.skip_days }}
-          SKIP_COMMIT: ${{ inputs.commit == 'true' && 'false' || 'true' }}
+          CLAUDE_CHECK_SKIP_DAYS: ${{ inputs.skip_days || '0' }}
+          SKIP_COMMIT: ${{ (github.event_name == 'schedule' || inputs.commit == 'true') && 'false' || 'true' }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GIT_USER_EMAIL: "fsis-bot@visipilot.com"
           GIT_USER_NAME: "VisiPilot Intelligence System (FSIS-LM)"
           HF_HUB_DISABLE_PROGRESS_BARS: "1"
           TOKENIZERS_PARALLELISM: "false"
         run: |
-          echo "Mode: $([ "${{ inputs.commit }}" = "true" ] && echo CUTOVER-writes-data || echo DRY-RUN-no-writes)"
+          echo "Mode: $([ "${{ github.event_name == 'schedule' || inputs.commit == 'true' }}" = "true" ] && echo CUTOVER-writes-data || echo DRY-RUN-no-writes)"
           python -m pipeline.claude_check
 
       - name: Summary
@@ -690,8 +690,8 @@ jobs:
           {
             echo "## FSIS-LM Reviewer — $(TZ=Europe/Athens date '+%Y-%m-%d %H:%M') Athens"
             echo ""
-            echo "Mode: **$([ "${{ inputs.commit }}" = "true" ] && echo 'CUTOVER (data written)' || echo 'DRY-RUN (no writes)')**"
-            echo "Reject threshold: ${{ inputs.reject_threshold }}"
+            echo "Mode: **$([ "${{ github.event_name == 'schedule' || inputs.commit == 'true' }}" = "true" ] && echo 'CUTOVER (data written)' || echo 'DRY-RUN (no writes)')**"
+            echo "Reject threshold: ${{ inputs.reject_threshold || '0.60' }}"
             echo ""
             echo "Recalls sheet rows: $(python -c "
           import openpyxl

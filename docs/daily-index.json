@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "url": "daily/2026-12-11.html",
+      "total": 4,
+      "tier1": 3,
+      "outbreak": 0,
+      "by_region": {
+        "Asia": 1,
+        "Europe": 2,
+        "Africa": 1
+      },
+      "generated": "2026-12-12T20:23:25Z"
+    },
+    {
       "date": "2026-12-10",
       "url": "daily/2026-12-10.html",
       "total": 3,

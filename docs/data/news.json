@@ -1,5 +1,15 @@
 [
  {
+  "Published (UTC)": "2026-12-13 03:03 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Sheep cheese recalled in Canada because of Listeria contamination",
+  "Link": "https://www.foodsafetynews.com/2026/12/sheep-cheese-recalled-in-canada-because-of-listeria-contamination",
+  "Retrieved (UTC)": "2026-12-13 03:59 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-12 02:54 UTC",
   "Pathogen": "Salmonella spp.",
   "Event": "Recall",
@@ -5080,286 +5090,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-12 16:00 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Nestlé transforms tube feeding with direct connect nutrition",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/12/nestle-expands-medical-nutrition-with-plant-based-tube-feeding-range",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 15:40 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "UK nutrient profiling models miss half of unhealthy ultra-processed foods",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/12/study-challenges-uk-nutrient-profiling-models",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 15:27 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Info Session on EFSA’s 2027/2028 Funding opportunities",
-  "Link": "https://www.efsa.europa.eu/en/events/info-session-efsas-20272028-funding-opportunities",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 14:46 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende transactionnelle de 12 000 € à l’encontre de la société GMS MOTORS TRADING, exploitant un établissement à Angers",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-transactionnelle-de-12-000-eur-lencontre-de-la-societe-gms-motors-trading-exploitant-un",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 14:41 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "It’s time to get serious about cyber security",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/12/cisa-warns-food-retailers-of-refrigeration-cyberattacks",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 14:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Will RFK Jr face impeachment in 2027?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/12/will-rfk-jr-face-impeachment-in-2027",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 13:40 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Safety of Garcinia mangostana L. (mangosteen) peel extract as a novel food pursuant to Regulation (EU) 2015/2283",
-  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.10393",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 12:59 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Surveillance of West Nile virus infections in humans and animals in Europe, monthly report – data submitted up to 4 November 2026",
-  "Link": "https://www.efsa.europa.eu/en/efsajournal/pub/11091",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 12:19 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Mondelēz vision for the future of confectionery and snacking",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/12/mondelez-vision-for-the-future-of-confectionery-and-snacking",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 12:04 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Nestlé offloads British meal-kit firm SimplyCook",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/11/12/nestle-sells-uk-meal-kit-firm-simplycook",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 11:10 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Truffes et produits truffés : bien choisir son produit",
-  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/truffes-et-produits-truffes-bien-choisir-son-produit",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 11:00 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Chocolat : consultez les étiquettes !",
-  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/chocolat-consultez-les-etiquettes",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:45 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Marquage « CE » : pour des achats en toute tranquillité",
-  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/marquage-ce-pour-des-achats-en-toute-tranquillite",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:21 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Magnum sues Aldi over copycat products",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/11/12/magnum-sues-aldi-for-copyright-infringement",
-  "Retrieved (UTC)": "2026-11-13 19:17 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:16 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Doomspending: will it overtake health and wellness?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/12/doomspending-could-it-overtake-health-and-wellness",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:15 UTC",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Illness",
-  "Source": "Food Safety Magazine",
-  "Title": "UV Plus Heat Treatment Unable to Eliminate Food Safety Risk of Clostridium in Honey",
-  "Link": "https://www.food-safety.com/articles/12013-uv-plus-heat-treatment-unable-to-eliminate-food-safety-risk-of-clostridium-in-honey",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "PHARMACIE DE LESCOMBES",
-  "Link": "https://www.anses.fr/fr/pharmacie-lescombes",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "MA PHARMACIE BOSC",
-  "Link": "https://www.anses.fr/fr/ma-pharmacie-bosc",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "NOUVELLE PHARMACIE DES ARENES",
-  "Link": "https://www.anses.fr/fr/nouvelle-pharmacie-arenes",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "SELARL PHARMACIE ACTI-SUD",
-  "Link": "https://www.anses.fr/fr/selarl-pharmacie-acti-sud",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "SELARL PHARMACIE DU SOLEIL",
-  "Link": "https://www.anses.fr/fr/selarl-pharmacie-du-soleil",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "PHARMACIE ALBO",
-  "Link": "https://www.anses.fr/fr/pharmacie-albo",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "MA PHARMACIE BERGONIE",
-  "Link": "https://www.anses.fr/fr/ma-pharmacie-bergonie",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "PHARMACIE RIBAULT",
-  "Link": "https://www.anses.fr/fr/pharmacie-ribault",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "GRANDE PHARMACIE DE CHARCOT",
-  "Link": "https://www.anses.fr/fr/grande-pharmacie-charcot",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 10:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "PHARMACIE FRISON-PEAN",
-  "Link": "https://www.anses.fr/fr/pharmacie-frison-pean",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 09:01 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Santé : polluants, pathogènes, stress… à quoi les humains et l’ensemble des êtres vivants sont-ils exposés ? On fait le point",
-  "Link": "https://www.anses.fr/fr/actualite/sante-polluants-pathogenes-stress-quoi-humains-lensemble-etres-vivants-sont-ils-exposes",
-  "Retrieved (UTC)": "2026-11-03 19:10 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-12 09:00 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Non-conformité de produits en acier : les clients doivent être informés",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/non-conformite-de-produits-en-acier-les-clients-doivent-etre-informes",
-  "Retrieved (UTC)": "2026-11-12 19:37 UTC",
-  "Category": "Regulatory"
- },
- {
   "Published (UTC)": "2026-11-13T05:05:00Z",
   "Pathogen": "",
   "Event": "Outbreak",
@@ -5376,36 +5106,6 @@
   "Source": "Food Safety News",
   "Title": "FDA increases enforcement of import rules for canned goods, mushrooms, seafood and more",
   "Link": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-of-import-rules-for-canned-goods-mushrooms-seafood-and-more/",
-  "Retrieved (UTC)": "2026-11-13T20:56:26Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-12T05:05:00Z",
-  "Pathogen": "",
-  "Event": "Alert",
-  "Source": "Food Safety News",
-  "Title": "Europe on alert as cyberattacks lead to spoiled food",
-  "Link": "https://www.foodsafetynews.com/2026/11/europe-on-alert-as-cyberattacks-lead-to-spoiled-food/",
-  "Retrieved (UTC)": "2026-11-13T20:56:26Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-12T05:03:00Z",
-  "Pathogen": "",
-  "Event": "Research",
-  "Source": "Food Safety News",
-  "Title": "Research shows link between feedlot runoff and produce contamination",
-  "Link": "https://www.foodsafetynews.com/2026/11/research-shows-link-between-feedlot-runoff-and-produce-contamination/",
-  "Retrieved (UTC)": "2026-11-13T20:56:26Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-12T05:01:00Z",
-  "Pathogen": "",
-  "Event": "Recall",
-  "Source": "Food Safety News",
-  "Title": "Pork products linked to rise in Swiss hepatitis E cases",
-  "Link": "https://www.foodsafetynews.com/2026/11/pork-products-linked-to-rise-in-swiss-hepatitis-e-cases/",
   "Retrieved (UTC)": "2026-11-13T20:56:26Z",
   "Category": ""
  },
@@ -5997,6 +5697,36 @@
   "Title": "FDA posts outbreak report, redacts names of companies involved",
   "Link": "https://www.foodsafetynews.com/2026/12/fda-posts-outbreak-report-redacts-names-of-companies-involved/",
   "Retrieved (UTC)": "2026-12-11T07:12:00Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-12T04:23:45Z",
+  "Pathogen": "Salmonella",
+  "Event": "Research",
+  "Source": "Food Poison Journal",
+  "Title": "Little Wicomico Oysters Test Positive for Salmonella a Sixth Time: Four of Five Leases on November 30, Seventh Round Pending, River Closed Into January, 37 Sick in 16 States",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/little-wicomico-oysters-test-positive-for-salmonella-a-sixth-time-four-of-five-leases-on-november-30-seventh-round-pending-river-closed-into-january-37-sick-in-16-states/",
+  "Retrieved (UTC)": "2026-12-12T07:08:20Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-12T04:20:58Z",
+  "Pathogen": "Salmonella",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Nuwati Herbals Toxaway Tea Recalled for Salmonella in Its Yellow Dock Root: Batch 261502, Sold Through Amazon in Seven States, the Second Product Pulled Over the Same Supplier Lot, and FDA Posted It 2",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/nuwati-herbals-toxaway-tea-recalled-for-salmonella-in-its-yellow-dock-root-batch-261502-sold-through-amazon-in-seven-states-the-second-product-pulled-over-the-same-supplier-lot-and-fda-p/",
+  "Retrieved (UTC)": "2026-12-12T07:08:20Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-12T03:13:34Z",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Publisher's Platform: An FDA official says the agency is considering naming the companies behind outbreaks",
+  "Link": "https://www.foodsafetynews.com/2026/12/publishers-platform-an-fda-official-says-the-agency-is-considering-naming-the-companies-behind-outbreaks/",
+  "Retrieved (UTC)": "2026-12-12T07:08:20Z",
   "Category": ""
  }
 ]

@@ -1,5 +1,245 @@
 [
  {
+  "Published (UTC)": "2026-12-16 05:22 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Why Nestlé is betting $240m on Malaysia",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/16/why-nestle-is-betting-240m-on-malaysia",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-16 05:20 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Regulatory recap: Our Top 10 APAC F&B policy stories from 2026",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/16/our-top-10-apac-fb-policy-stories-from-2026",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-16 05:03 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "Botulism risk prompts French warning",
+  "Link": "https://www.foodsafetynews.com/2026/12/botulism-risk-prompts-french-warning",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-16 05:01 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Illness",
+  "Source": "Food Safety News",
+  "Title": "New Zealand report reveals 2025 foodborne illness trends",
+  "Link": "https://www.foodsafetynews.com/2026/12/new-zealand-report-reveals-2025-foodborne-illness-trends",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-15 17:46 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Dead plants can accelerate the spread of crop disease",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/15/dead-plants-accelerate-crop-disease-spread-study-claims",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 16:37 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "FDA Press Releases",
+  "Title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+  "Link": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 16:26 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Mondelēz reveals high-tech secret behind latest Oreo launch",
+  "Link": "https://www.confectionerynews.com/Article/2026/12/15/mondelez-unveils-christmas-oreos-powered-by-new-technology",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 14:52 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "FDA Press Releases",
+  "Title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+  "Link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 14:26 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Almost one in five GLP-1 users plan to pause treatment over Christmas",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/15/almost-one-in-five-glp-1-users-plan-to-pause-treatment-over-christmas",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 14:22 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Precision fermentation startup Fooditive moves to New York, citing EU hurdles",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/15/fooditive-plans-rochester-hq-after-grow-ny-win",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 14:09 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "PepsiCo abandons integration plans as leadership pressure mounts",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/15/pepsico-rethinks-strategy-amid-ceo-uncertainty",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 12:43 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Who will control the food industry in 2050?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/15/who-will-control-the-food-industry-in-2050",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 12:40 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Safety of a feed additive consisting of Camellia oleifera C.Abel seed extract for chickens for fattening (NOR-FEED SAS)",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.11259",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 12:32 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "San Francisco Herb Yellow Dock Root Recalled For Salmonella",
+  "Link": "https://foodpoisoningbulletin.com/2026/san-francisco-herb-yellow-dock-root-recalled-for-salmonella",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-15 12:11 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Tufts E. coli Outbreak Associated With Romaine Lettuce",
+  "Link": "https://foodpoisoningbulletin.com/2026/tufts-e-coli-outbreak-associated-with-romaine-lettuce",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-15 11:41 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Putin claims Trump has personally asked him not to seize Coca-Cola HBC’s assets",
+  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/15/trump-allegedly-asks-putin-not-to-seize-coca-cola-hbcs-russia-assets",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 11:00 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Lucozade and Ribena owner sees shipments halted by cyber-attack",
+  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/15/lucozade-and-ribena-owner-hit-by-cyber-attack",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 10:51 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "MAHA’s food priorities may outlast its political origins",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/15/bipartisan-voter-support-for-maha-food-policies",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 10:10 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "PepsiCo board considers ousting CEO",
+  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/15/pepsico-to-consider-ousting-ceo-over-poor-performance",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 10:00 UTC",
+  "Pathogen": "Campylobacter",
+  "Event": "News",
+  "Source": "Food Safety Magazine",
+  "Title": "EU Agencies Link Antibiotic Use in Poultry to Drug-Resistant Campylobacter Infections in Humans",
+  "Link": "https://www.food-safety.com/articles/12100-eu-agencies-link-antibiotic-use-in-poultry-to-drug-resistant-campylobacter-infections-in-humans",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-15 09:57 UTC",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "EFSA",
+  "Title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+  "Link": "https://www.efsa.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 09:57 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Antimicrobial consumption and resistance in bacteria from humans and food-producing animals",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.11022",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 09:43 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "RASNEX - AI tool on automated data extraction from RASFF notifications",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-8674",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-15 07:30 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "News",
+  "Source": "Food Safety Magazine",
+  "Title": "Food Safety Five Ep. 40: New Research on Microbial Contamination and Control Across the Food Supply",
+  "Link": "https://www.food-safety.com/articles/12095-food-safety-five-ep-40-new-research-on-microbial-contamination-and-control-across-the-food-supply",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-15 07:06 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -117,6 +357,16 @@
   "Title": "BAKREU Dried Goby Fish Recalled For Botulism Risk",
   "Link": "https://foodpoisoningbulletin.com/2026/bakreu-dried-goby-fish-recalled-for-botulism-risk",
   "Retrieved (UTC)": "2026-12-15 09:35 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-14 15:53 UTC",
+  "Pathogen": "Cyclospora",
+  "Event": "Outbreak",
+  "Source": "Food Safety Magazine",
+  "Title": "Inspection Records Reveal Sanitation Violations at Taylor Farms Mexico Facility Behind Lettuce Cyclospora Outbreak",
+  "Link": "https://www.food-safety.com/articles/12098-inspection-records-reveal-sanitation-violations-at-taylor-farms-mexico-facility-behind-lettuce-cyclospora-outbreak",
+  "Retrieved (UTC)": "2026-12-16 05:37 UTC",
   "Category": "Outbreak"
  },
  {
@@ -5008,16 +5258,6 @@
   "Link": "https://www.foodnavigator.com/Article/2026/11/16/5SZ46LZMUFBP3DYSIV7T6UK63U",
   "Retrieved (UTC)": "2026-11-16 21:42 UTC",
   "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-16 05:05 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "FDA investigating two new Salmonella outbreaks",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-investigating-two-new-salmonella-outbreaks",
-  "Retrieved (UTC)": "2026-11-16 05:07 UTC",
-  "Category": "Outbreak"
  },
  {
   "Published (UTC)": "2026-11-21T05:54:42Z",

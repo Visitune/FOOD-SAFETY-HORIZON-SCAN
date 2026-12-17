@@ -1,5 +1,37 @@
 [
  {
+  "Date": "2026-12-15",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Italy | Notifying: Germany",
+  "Brand": "—",
+  "Product": "Salmonella spp. in rocket from Italy",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella spp. in rocket from Italy; risk: potentially serious; category: fruits and vegetables",
+  "Class": "Information",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893495",
+  "Notes": "[RASFF #2026.11172; classification: information notification for attention; category: fruits and vegetables; notifId=893495] [claude-check 2026-12-17: pass; rasff auto-approve (official EU source, no public page to fetch)]"
+ },
+ {
+  "Date": "2026-12-15",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Slovakia | Notifying: Czechia",
+  "Brand": "—",
+  "Product": "Listeria monocytogenes in bacon from Slovakia.",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria monocytogenes in bacon from Slovakia.; risk: serious; category: meat and meat products (other than poultry)",
+  "Class": "Alert",
+  "Country": "Slovakia",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893400",
+  "Notes": "[RASFF #2026.11163; classification: alert notification; category: meat and meat products (other than poultry); notifId=893400] [claude-check 2026-12-17: pass; rasff auto-approve (official EU source, no public page to fetch)]"
+ },
+ {
   "Date": "2026-12-14",
   "Source": "RASFF (EU)",
   "Company": "Origin: Poland | Notifying: Denmark",

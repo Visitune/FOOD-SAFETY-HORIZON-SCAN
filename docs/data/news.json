@@ -1,5 +1,55 @@
 [
  {
+  "Published (UTC)": "2026-12-17 00:30 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Big news 2026: FoodNavigator’s Top 10 most-read APAC stories this year",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/17/foodnavigators-top-10-most-read-apac-stories-from-2026",
+  "Retrieved (UTC)": "2026-12-17 04:53 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-17 00:17 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Twinings expands tea range with wellness and packaging updates",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/17/twinings-expands-tea-range-with-wellness-and-packaging-updates",
+  "Retrieved (UTC)": "2026-12-17 04:53 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-17 00:15 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth",
+  "Retrieved (UTC)": "2026-12-17 04:53 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-17 00:13 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Drink Wholesome: From stomach upsets to protein shakes for sensitive guts",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/17/drink-wholesome-from-stomach-upsets-to-protein-shakes-for-sensitive-guts",
+  "Retrieved (UTC)": "2026-12-17 04:53 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-17 00:05 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Functional food innovation: From gut and mental health to metabolic nutrition",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition",
+  "Retrieved (UTC)": "2026-12-17 04:53 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-16 17:58 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -5190,46 +5240,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-17 03:33 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Cocoa complications: Senior leaders warn of complex challenges ahead",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/17/cocoa-supply-recovers-but-demand-and-resilience-remain-challenges",
-  "Retrieved (UTC)": "2026-11-17 06:53 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-17 03:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "New Protein Watch: Asia growth, yoghurt and cultivated meat",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/17/new-protein-focus-asia-growth-yoghurt-and-cultivated-meat",
-  "Retrieved (UTC)": "2026-11-17 06:53 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-16 22:55 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Médicaments antimicrobiens chez l’animal : Surveillance des ventes et des usages - Rapport 2025",
-  "Link": "https://www.anses.fr/fr/document/Medicaments-antimicrobiens-chez-animal-rapport-annuel-2025",
-  "Retrieved (UTC)": "2026-11-17 06:53 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-16 22:53 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Bilan 2025 du réseau d'épidémiosurveillance de l'antibiorésistance des bactéries pathogènes animales (Résapath)",
-  "Link": "https://www.anses.fr/fr/document/Resapath-rapport-annuel-2025",
-  "Retrieved (UTC)": "2026-11-17 06:53 UTC",
-  "Category": "Regulatory"
- },
- {
   "Published (UTC)": "2026-11-21T05:54:42Z",
   "Pathogen": "Escherichia coli (generic)",
   "Event": "Outbreak",
@@ -5306,26 +5316,6 @@
   "Source": "Food Poison Journal",
   "Title": "Ohio University E. coli Outbreak: 16 Students Confirmed, the Health Department Says the Onset Dates Line Up, and No Source Is Named. What That Means, What Should Be Published Next, and What Students S",
   "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/ohio-university-e-coli-outbreak-16-students-confirmed-the-health-department-says-the-onset-dates-line-up-and-no-source-is-named-what-that-means-what-should-be-published-next-and-what/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-16T15:18:29Z",
-  "Pathogen": "Shiga toxin-producing E. coli (STEC)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "CDC and FDA Closed the Graziers Raw Milk Cheese E. coli O26 Outbreak at 18 Sick in Ten States, Nine Hospitalized and Three Children With Kidney Failure. The Last Illness Began Four Days Before the Rec",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/cdc-and-fda-closed-the-graziers-raw-milk-cheese-e-coli-o26-outbreak-at-18-sick-in-ten-states-nine-hospitalized-and-three-children-with-kidney-failure-the-last-illness-began-four-days-befo/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-16T15:15:37Z",
-  "Pathogen": "Salmonella",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Virginia’s Fourth Round of Little Wicomico Oyster Tests Is Positive for Salmonella: Ten of Ten Samples From Five Leases. Four Rounds in Five Weeks, Zero Clean, No Serotypes Since October 21, and the W",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/virginias-fourth-round-of-little-wicomico-oyster-tests-is-positive-for-salmonella-ten-of-ten-samples-from-five-leases-four-rounds-in-five-weeks-zero-clean-no-serotypes-since-october/",
   "Retrieved (UTC)": "2026-11-21T20:36:38Z",
   "Category": ""
  },

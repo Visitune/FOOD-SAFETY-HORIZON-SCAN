@@ -1,5 +1,15 @@
 [
  {
+  "Published (UTC)": "2026-12-17 20:39 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "General Mills Q2: Cheerios Protein tops $100M as retail sales slip",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/17/general-mills-warns-costs-will-pinch-profit-as-mcnabb-prepares-to-take-over",
+  "Retrieved (UTC)": "2026-12-18 04:13 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-17 17:34 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -5110,26 +5120,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-17 20:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "FDA Press Releases",
-  "Title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
-  "Link": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
-  "Retrieved (UTC)": "2026-11-18 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-17 19:15 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "FDA Press Releases",
-  "Title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
-  "Link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
-  "Retrieved (UTC)": "2026-11-17 20:31 UTC",
-  "Category": "Regulatory"
- },
- {
   "Published (UTC)": "2026-11-21T05:54:42Z",
   "Pathogen": "Escherichia coli (generic)",
   "Event": "Outbreak",
@@ -5196,16 +5186,6 @@
   "Source": "Food Poison Journal",
   "Title": "Ohio University E. coli Outbreak: What We Know and What We Don’t",
   "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/ohio-university-e-coli-outbreak-what-we-know-and-what-we-dont/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-17T16:53:37Z",
-  "Pathogen": "Escherichia coli (generic)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Ohio University E. coli Outbreak: 16 Students Confirmed, the Health Department Says the Onset Dates Line Up, and No Source Is Named. What That Means, What Should Be Published Next, and What Students S",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/ohio-university-e-coli-outbreak-16-students-confirmed-the-health-department-says-the-onset-dates-line-up-and-no-source-is-named-what-that-means-what-should-be-published-next-and-what/",
   "Retrieved (UTC)": "2026-11-21T20:36:38Z",
   "Category": ""
  },

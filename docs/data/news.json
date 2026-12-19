@@ -1,5 +1,15 @@
 [
  {
+  "Published (UTC)": "2026-12-18 17:34 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "3 food predictions that came true in 2026 (and 3 that didn’t)",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/18/food-predictions-2026-3-right-and-3-wrong",
+  "Retrieved (UTC)": "2026-12-19 04:09 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-18 16:47 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -4880,56 +4890,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-19 00:37 UTC",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Recall",
-  "Source": "Food Safety News",
-  "Title": "Aldi recalls pasta because of botulism risk",
-  "Link": "https://www.foodsafetynews.com/2026/11/aldi-recalls-tortelloni-because-of-botulism-risk",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-18 22:26 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Chomps deal: Sixth Street buys $350 million minority stake in meat snack co",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/18/chomps-deal-sixth-street-buys-350-million-minority-stake",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-18 19:13 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "FDA Press Releases",
-  "Title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
-  "Link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-18 17:41 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "How could GLP-1s impact Christmas consumption?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/18/glp-1-users-to-cut-back-on-christmas-food",
-  "Retrieved (UTC)": "2026-11-18 20:03 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-18 17:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Can European food and drink manufacturing stay competitive on the global stage?",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/18/can-europe-retain-its-food-manufacturing-edge",
-  "Retrieved (UTC)": "2026-11-18 20:03 UTC",
-  "Category": "Regulatory"
- },
- {
   "Published (UTC)": "2026-11-21T05:54:42Z",
   "Pathogen": "Escherichia coli (generic)",
   "Event": "Outbreak",
@@ -4946,56 +4906,6 @@
   "Source": "Food Poison Journal",
   "Title": "Tufts University Reports Five Illnesses in Suspected E. coli Outbreak Tied to Carmichael Dining Center: What Kind of E. coli, and 12 Questions for Health Officials",
   "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/tufts-university-reports-five-illnesses-in-suspected-e-coli-outbreak-tied-to-carmichael-dining-center-what-kind-of-e-coli-and-12-questions-for-health-officials/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-18T16:15:59Z",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Recall",
-  "Source": "Food Poison Journal",
-  "Title": "ALDI Recalls Priano Protein Tortelloni in Four Southern States Over Botulism Risk",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/aldi-recalls-priano-protein-tortelloni-in-four-southern-states-over-botulism-risk/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-18T16:14:14Z",
-  "Pathogen": "Salmonella",
-  "Event": "Recall",
-  "Source": "Food Poison Journal",
-  "Title": "Herb To Body Yellow Dock Root Recalled Nationwide for Possible Salmonella",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/herb-to-body-yellow-dock-root-recalled-nationwide-for-possible-salmonella/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-18T15:09:58Z",
-  "Pathogen": "Shiga toxin-producing E. coli (STEC)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "USDA Has Opened an Active E. coli O157:H7 Investigation With Ground Beef as the Suspect. No Recall, No Alert, No Case Count. The Same Morning CDC Added Three E. coli Files to Its Dashboard, None With ",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/usda-has-opened-an-active-e-coli-o157h7-investigation-with-ground-beef-as-the-suspect-no-recall-no-alert-no-case-count-the-same-morning-cdc-added-three-e-coli-files-to-its-d/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-18T08:26:13Z",
-  "Pathogen": "Escherichia coli (generic)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Three E. coli Outbreaks a Month On: Will County Found the Goat, San Luis Obispo Closed Its File Before a Preschooler Got Sick, and Dallas Has Said Nothing Since October 28",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/three-e-coli-outbreaks-a-month-on-will-county-found-the-goat-san-luis-obispo-closed-its-file-before-a-preschooler-got-sick-and-dallas-has-said-nothing-since-october-28/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-18T08:13:41Z",
-  "Pathogen": "Escherichia coli (generic)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Ohio University E. coli Outbreak: What We Know and What We Don’t",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/ohio-university-e-coli-outbreak-what-we-know-and-what-we-dont/",
   "Retrieved (UTC)": "2026-11-21T20:36:38Z",
   "Category": ""
  },

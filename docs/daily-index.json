@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "url": "daily/2026-12-18.html",
+      "total": 3,
+      "tier1": 2,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 2,
+        "Africa": 1
+      },
+      "generated": "2026-12-19T20:59:33Z"
+    },
+    {
       "date": "2026-12-17",
       "url": "daily/2026-12-17.html",
       "total": 2,
@@ -46,19 +58,6 @@
         "Unknown": 1
       },
       "generated": "2026-12-16T15:46:39Z"
-    },
-    {
-      "date": "2026-12-11",
-      "url": "daily/2026-12-11.html",
-      "total": 4,
-      "tier1": 3,
-      "outbreak": 0,
-      "by_region": {
-        "Asia": 1,
-        "Europe": 2,
-        "Africa": 1
-      },
-      "generated": "2026-12-12T20:23:25Z"
     }
   ]
 }

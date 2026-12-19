@@ -37,7 +37,7 @@ USAGE
     python -m pipeline.run_all 2>&1 | tee /tmp/run.log
     python -m pipeline.scraper_health_audit --log /tmp/run.log
 
-The threshold defaults to: fail the run if MORE THAN 33% of scrapers
+The threshold defaults to: fail the run if MORE THAN 15% of scrapers
 hard-failed. Override with SCRAPER_FAIL_PCT_THRESHOLD env var.
 """
 from __future__ import annotations
@@ -60,7 +60,7 @@ logging.basicConfig(
 )
 log = logging.getLogger("scraper-health")
 
-DEFAULT_FAIL_PCT = float(os.getenv("SCRAPER_FAIL_PCT_THRESHOLD", "33"))
+DEFAULT_FAIL_PCT = float(os.getenv("SCRAPER_FAIL_PCT_THRESHOLD", "15"))
 
 # ──────────────────────────────────────────────────────────────────────
 # Log line patterns

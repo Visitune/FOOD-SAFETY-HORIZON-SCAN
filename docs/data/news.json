@@ -1,5 +1,15 @@
 [
  {
+  "Published (UTC)": "2026-12-19 08:02 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Top 10 2026 Outbreaks: Number 10, Greenwise Blueberries E. coli",
+  "Link": "https://foodpoisoningbulletin.com/2026/top-10-2026-outbreaks-number-10-greenwise-blueberries-e-coli",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-18 17:34 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -460,6 +470,16 @@
   "Category": "Regulatory"
  },
  {
+  "Published (UTC)": "2026-12-16 16:59 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "ECDC News",
+  "Title": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-16 14:58 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -770,6 +790,16 @@
   "Category": "Outbreak"
  },
  {
+  "Published (UTC)": "2026-12-15 09:59 UTC",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "ECDC News",
+  "Title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-15 09:57 UTC",
   "Pathogen": "",
   "Event": "Outbreak",
@@ -1030,6 +1060,16 @@
   "Category": "Regulatory"
  },
  {
+  "Published (UTC)": "2026-12-14 11:21 UTC",
+  "Pathogen": "",
+  "Event": "Illness",
+  "Source": "ECDC News",
+  "Title": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-14 09:02 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -1247,6 +1287,16 @@
   "Title": "Pratiques de soins non conventionnelles : soyez attentif aux informations fournies",
   "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/pratiques-de-soins-non-conventionnelles-soyez-attentif-aux-informations-fournies",
   "Retrieved (UTC)": "2026-12-12 05:16 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-11 08:59 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "ECDC News",
+  "Title": "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/eus-ability-respond-health-threats-increase-three-new-eu-reference-laboratories-public",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
   "Category": "Regulatory"
  },
  {
@@ -1478,6 +1528,16 @@
   "Link": "https://www.food-safety.com/articles/12088-eu-foodborne-illness-data-for-2025-shows-salmonella-in-eggs-remains-a-leading-cause-of-outbreaks",
   "Retrieved (UTC)": "2026-12-11 05:25 UTC",
   "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-10 09:58 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "News",
+  "Source": "ECDC News",
+  "Title": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
  },
  {
   "Published (UTC)": "2026-12-10 09:57 UTC",
@@ -2227,6 +2287,16 @@
   "Title": "Relations commerciales entre plateformes d'intermédiation en ligne et vendeurs tiers français : la DGCCRF accompagne l'évolution des pratiques contractuelles",
   "Link": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/relations-commerciales-entre-plateformes-dintermediation-en-ligne-et-vendeurs-tiers-francais-la-dgccrf-accompagne-levolution",
   "Retrieved (UTC)": "2026-12-05 06:23 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-04 16:36 UTC",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "ECDC News",
+  "Title": "Ebola disease: Multi-country outbreak 2026",
+  "Link": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
   "Category": "Regulatory"
  },
  {
@@ -3130,6 +3200,26 @@
   "Category": "Regulatory"
  },
  {
+  "Published (UTC)": "2026-11-30 15:10 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "ECDC News",
+  "Title": "Shamonda: EFSA and ECDC assess animal- and public health risks",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-11-30 15:10 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "ECDC Risk assessments",
+  "Title": "Joint animal and public health risk assessment of Shamonda virus in the European Union",
+  "Link": "https://www.ecdc.europa.eu/en/publications-data/joint-animal-and-public-health-risk-assessment-shamonda-virus-european-union",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-11-30 14:57 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -3328,6 +3418,26 @@
   "Link": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-on-imports-because-of-salmonella-pesticides-illegal-colors",
   "Retrieved (UTC)": "2026-11-30 06:37 UTC",
   "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-11-30 05:00 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "ECDC News",
+  "Title": "One Region, three HIV epidemics: Why the European Region needs more than one response",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-11-30 05:00 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "ECDC News",
+  "Title": "World AIDS Day 2026",
+  "Link": "https://www.ecdc.europa.eu/en/news-events/world-aids-day-2026",
+  "Retrieved (UTC)": "2026-12-19 16:37 UTC",
+  "Category": "Regulatory"
  },
  {
   "Published (UTC)": "2026-11-27 16:16 UTC",
@@ -4580,316 +4690,6 @@
   "Category": "Regulatory"
  },
  {
-  "Published (UTC)": "2026-11-19 14:39 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Non-alcoholic beverage growth slows as category moves mainstream, pushing brands to consider next steps",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/non-alcoholic-beverage-sales-growth-slows-in-2026",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 14:25 UTC",
-  "Pathogen": "",
-  "Event": "Recall",
-  "Source": "Food Navigator",
-  "Title": "Once Upon A Farm sued over Tractor Wheels recall and toddler marketing",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/once-upon-a-farm-sued-over-tractor-wheels-safety-claims",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 14:19 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Male users and pill format driving growth in GLP-1 use",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/glp-1-pill-and-men-drives-weight-loss-drug-boom-in-great-britain",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 14:13 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Numéros surtaxés et pièges sur internet : attention aux mauvaises surprises !",
-  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/numeros-surtaxes-et-pieges-sur-internet-attention-aux-mauvaises-surprises",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 11:29 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Trade mark infringement escalates, putting brands at risk",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/trade-mark-protection-becomes-business-critical-for-food-and-drink-brands",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 10:15 UTC",
-  "Pathogen": "Cyclospora",
-  "Event": "Outbreak",
-  "Source": "Food Safety Magazine",
-  "Title": "California to Research Cyclospora Prevention",
-  "Link": "https://www.food-safety.com/articles/12036-california-to-research-cyclospora-prevention",
-  "Retrieved (UTC)": "2026-11-20 05:59 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 08:33 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "聚焦中国：挪威鲜奶、亚洲崛起、科技与研究动态",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/4CPYPWFVYFFT7L6Y2UWTPTW5RU",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 08:25 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "China Focus: Norwegian Fresh Milk, the rise of Asia, tech and research updates",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/china-focus-norwegian-fresh-milk-the-rise-of-asia-tech-and-research-updates",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 08:18 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "聚焦初创公司：蛋白质酸奶、贝索斯资助金得主和 GFTA",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/E3EG4RKYHFCZRGASZU6M7NFUGI",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 08:10 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "聚焦印度：Amul 乳品排名、Smöoy 专题和能量饮料",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/ZJ6PBX6CJFAWBBDVGTDTIZ34LU",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 08:02 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Le virus de l’hépatite E sous haute pression",
-  "Link": "https://www.anses.fr/fr/actualite/virus-lhepatite-e-haute-pression",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 07:45 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "聚焦中东：无麸质、本土软饮和清真规定",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/OMMOJ2JXB5BR7PDDDSD3QLCJUE",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 07:37 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "包装动态：麦维他在中国的动态、澳大利亚标签及迷你饮品",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/5OSZ5MW5FZBMRLOD5NK2OVBB2U",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:24 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Sierra Nevada Graziers Raw Cheese E. coli Outbreak Ends",
-  "Link": "https://foodpoisoningbulletin.com/2026/sierra-nevada-graziers-raw-cheese-e-coli-outbreak-ends",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:08 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "FDA report fails to name restaurants, packing house, farms behind Salmonella outbreak",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-report-fails-to-name-restaurants-packing-house-farms-behind-salmonella-outbreak",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:06 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "FDA report on romaine outbreak has much information redacted",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-report-on-romaine-outbreak-has-much-information-redacted",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:06 UTC",
-  "Pathogen": "Cyclospora",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Senators ask HHS Inspector General to investigate Cyclospora outbreak response",
-  "Link": "https://www.foodsafetynews.com/2026/11/senators-ask-hhs-inspector-general-to-investigate-cyclospora-outbreak-response",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "FDA report withholds information on what produce sickened more than 100",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-report-withholds-information-on-what-produce-sickened-more-than-100",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Produit (usages ou partie traités par un autre RMS) - TEPPEKI ULTRA",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-produit-usages-partie-traites-autre-rms-teppeki",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Autorisation de mise sur le marché d'un produit générique d'un produit phytopharmaceutique - DEDALUS",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-autorisation-mise-marche-dun-produit-175",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Modification d'une autorisation de mise sur le marche d'une matière fertilisante ou d'un support de culture (autre modification) - KSC I PHYT-ACTYL",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-modification-dune-autorisation-mise-marche-35",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Modification des informations déclarées dans une demande en cours d'évaluation d'un produit phytopharmaceutique - SI 4923",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-modification-informations-declarees-demande-68",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Nouveau permis de commerce parallèle d'un produit phytopharmaceutique - CYANTHRIA 100 OD",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-nouveau-permis-commerce-parallele-dun-produit-82",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Nouveau permis de commerce parallèle d'un produit phytopharmaceutique - ACLODEF",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-nouveau-permis-commerce-parallele-dun-produit-81",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Nouveau permis de commerce parallèle d'un produit phytopharmaceutique - KERLOHAS WG",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-nouveau-permis-commerce-parallele-dun-produit-80",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Nouveau permis de commerce parallèle d'un produit phytopharmaceutique - TERPOMA",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-nouveau-permis-commerce-parallele-dun-produit-79",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:05 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "Conclusions d'évaluation: Extension d'origine d'un permis de commerce parallèle d'un produit phytopharmaceutique - MARAVE",
-  "Link": "https://www.anses.fr/fr/evaluations/phytosanitaire/conclusions-devaluation-extension-dorigine-dun-permis-commerce-5",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 05:04 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "Tomato restrictions eased in Italy after Salmonella concerns",
-  "Link": "https://www.foodsafetynews.com/2026/11/tomato-restrictions-eased-in-italy-after-salmonella-concerns",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:03 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "FDA reports one outbreak has ended; investigations into others continue",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-reports-one-outbreak-has-ended-investigations-into-others-continue",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 05:01 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Case Count in Ohio University’s E. coli Outbreak Increases to 16",
-  "Link": "https://foodpoisoningbulletin.com/2026/case-count-in-ohio-universitys-e-coli-outbreak-increases-to-16",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 04:46 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Fresh To You Biscuit Sandwiches Recall For Listeria Expands",
-  "Link": "https://foodpoisoningbulletin.com/2026/fresh-to-you-biscuit-sandwiches-recall-for-listeria-expands",
-  "Retrieved (UTC)": "2026-11-19 06:16 UTC",
-  "Category": "Outbreak"
- },
- {
   "Published (UTC)": "2026-11-21T05:54:42Z",
   "Pathogen": "Escherichia coli (generic)",
   "Event": "Outbreak",
@@ -5667,6 +5467,16 @@
   "Title": "33 bread products recalled because of aluminum fragments",
   "Link": "https://www.foodsafetynews.com/2026/12/33-bread-products-recalled-because-of-aluminum-fragments/",
   "Retrieved (UTC)": "2026-12-18T08:37:27Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-19T01:40:35Z",
+  "Pathogen": "",
+  "Event": "Alert",
+  "Source": "Food Safety News",
+  "Title": "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen",
+  "Link": "https://www.foodsafetynews.com/2026/12/usda-issues-alert-about-trader-joes-meatloaf-because-of-undeclared-allergen/",
+  "Retrieved (UTC)": "2026-12-19T08:19:34Z",
   "Category": ""
  }
 ]

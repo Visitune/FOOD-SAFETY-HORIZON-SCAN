@@ -59,6 +59,10 @@ OFFICIAL_FEEDS = [
     ("FSA UK News",        "https://www.food.gov.uk/rss-feed/news"),
     ("ANSES",              "https://www.anses.fr/fr/rss.xml"),
     ("DGCCRF",              "https://www.economie.gouv.fr/dgccrf/rss"),
+    ("ECDC News",           "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed"),
+    ("ECDC Risk assessments", "https://www.ecdc.europa.eu/en/taxonomy/term/1295/feed"),
+    ("ECDC Epidemiological updates", "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed"),
+    ("GFSI",                "https://mygfsi.com/feed/"),
 ]
 
 # Pathogen whitelist — first regex to match wins. Order matters: put more

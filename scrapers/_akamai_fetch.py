@@ -86,6 +86,7 @@ _AKAMAI_HOSTS: frozenset = frozenset({
     "www.fsis.usda.gov",    # USDA FSIS recall API
     "www.fda.gov.ph",       # Philippines FDA advisories
     "www.gov.il",           # Israel MoH food recall page
+    "www.lebensmittelwarnung.de",  # BVL DE, 403 requests / 200 curl_cffi 2026-12-19
 })
 
 # Browser fingerprint profile. Chrome131 = current-generation, well

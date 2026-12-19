@@ -172,9 +172,47 @@ def categorize_run(log_text: str) -> Tuple[Dict[str, str], Dict[str, int]]:
     return per_scraper, summary
 
 
+def apply_empty_streaks(per_scraper: Dict[str, str],
+                        summary: Dict[str, int],
+                        out_path: Path = HEALTH_PATH) -> Dict[str, int]:
+    """Flag OK_EMPTY streaks: >=3 consecutive empty runs after data.
+
+    Previous state is read from the existing health JSON before it is
+    overwritten. A scraper that returned data resets its streak; a
+    scraper empty for 3+ consecutive audits becomes SUSPECT_EMPTY so a
+    silently broken parser no longer reads as a legitimately empty
+    window. Returns the new streak map to persist in the report.
+    """
+    prev_streaks: Dict[str, int] = {}
+    prev_states: Dict[str, str] = {}
+    try:
+        prev = json.loads(out_path.read_text(encoding="utf-8"))
+        prev_streaks = prev.get("empty_streaks", {}) or {}
+        prev_states = prev.get("per_scraper", {}) or {}
+    except Exception:
+        pass
+    streaks: Dict[str, int] = {}
+    for name, state in list(per_scraper.items()):
+        if state == "OK":
+            streaks[name] = 0
+        elif state == "OK_EMPTY":
+            streak = int(prev_streaks.get(name, 0)) + 1
+            # First empty right after returning data counts from 1;
+            # only a sustained streak is suspect.
+            streaks[name] = streak
+            if streak >= 3 and prev_states.get(name) in ("OK", "OK_EMPTY", "SUSPECT_EMPTY"):
+                per_scraper[name] = "SUSPECT_EMPTY"
+                summary["OK_EMPTY"] = max(0, summary.get("OK_EMPTY", 0) - 1)
+                summary["SUSPECT_EMPTY"] = summary.get("SUSPECT_EMPTY", 0) + 1
+        else:
+            streaks[name] = int(prev_streaks.get(name, 0))
+    return streaks
+
+
 def write_health_report(per_scraper: Dict[str, str],
                         summary: Dict[str, int],
                         out_path: Path = HEALTH_PATH) -> None:
+    empty_streaks = apply_empty_streaks(per_scraper, summary, out_path)
     total = sum(summary.values())
     failed = sum(v for k, v in summary.items() if k.startswith("FAIL_"))
     ok = summary.get("OK", 0) + summary.get("OK_EMPTY", 0)
@@ -192,6 +230,9 @@ def write_health_report(per_scraper: Dict[str, str],
         },
         "by_state": summary,
         "per_scraper": per_scraper,
+        "empty_streaks": empty_streaks,
+        "suspect_empty": sorted(
+            n for n, st in per_scraper.items() if st == "SUSPECT_EMPTY"),
         "fail_threshold_pct": DEFAULT_FAIL_PCT,
         "exceeded_threshold": fail_pct > DEFAULT_FAIL_PCT,
     }

@@ -6,5 +6,5 @@ from scrapers._base import GenericGeminiScraper
 class ANSVSAScraper(GenericGeminiScraper):
     AGENCY = "ANSVSA (RO)"
     COUNTRY = "Romania"
-    INDEX_URLS = ['https://www.ansvsa.ro/categorie/comunicate/alerte-alimentare/']
+    INDEX_URLS = ['https://www.ansvsa.ro/blog/category/retragere-produse-alimentare/retragere-alimente-2026/']
     LANGUAGE = "ro"

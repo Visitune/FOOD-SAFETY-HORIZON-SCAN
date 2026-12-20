@@ -10,6 +10,16 @@
   "Category": "Outbreak"
  },
  {
+  "Published (UTC)": "2026-12-18 22:34 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "FDA Press Releases",
+  "Title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+  "Link": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+  "Retrieved (UTC)": "2026-12-20 03:54 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-18 17:34 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -4628,66 +4638,6 @@
   "Link": "https://www.foodsafetynews.com/2026/11/outbreaks-and-infections-in-focus-at-escaide",
   "Retrieved (UTC)": "2026-11-20 05:59 UTC",
   "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 20:26 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "News",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Capitola Beach in California Closed For E. coli Contamination",
-  "Link": "https://foodpoisoningbulletin.com/2026/capitola-beach-in-california-closed-for-e-coli-contamination",
-  "Retrieved (UTC)": "2026-11-20 19:40 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 18:31 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Le site SignalConso est en maintenance",
-  "Link": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/le-site-signalconso-est-en-maintenance",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 18:10 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Grand Strand Biscuits Recalled For Possible Listeria",
-  "Link": "https://foodpoisoningbulletin.com/2026/grand-strand-biscuits-recalled-for-possible-listeria",
-  "Retrieved (UTC)": "2026-11-20 19:40 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-19 17:19 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Is the future of food colour changing the flavour game?",
-  "Link": "https://www.bakeryandsnacks.com/Article/2026/11/19/natural-food-colours-the-flavour-challenge-for-bakery-and-snacks",
-  "Retrieved (UTC)": "2026-11-20 19:40 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 16:57 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Hershey takes festive treats beyond chocolate",
-  "Link": "https://www.confectionerynews.com/Article/2026/11/19/hershey-expands-festive-range-with-sweets-and-snacks",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-19 16:39 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "How GLP-1s are accelerating dairy protein demand",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/19/arla-danone-glp-1s-drive-dairy-protein-demand",
-  "Retrieved (UTC)": "2026-11-19 20:02 UTC",
-  "Category": "Regulatory"
  },
  {
   "Published (UTC)": "2026-11-21T05:54:42Z",

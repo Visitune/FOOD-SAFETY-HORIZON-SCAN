@@ -4480,62 +4480,12 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-21 03:51 UTC",
-  "Pathogen": "E. coli / STEC",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "E. coli infections documented at Tufts University",
-  "Link": "https://www.foodsafetynews.com/2026/11/e-coli-infections-documented-at-tufts-university",
-  "Retrieved (UTC)": "2026-11-21 05:54 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-21 01:55 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Safety News",
-  "Title": "Fresh & Ready expands recall of biscuit sandwiches because of Listeria risk",
-  "Link": "https://www.foodsafetynews.com/2026/11/fresh-ready-expands-recall-of-biscuit-sandwiches-because-of-listeria-risk",
-  "Retrieved (UTC)": "2026-11-21 05:54 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-21 01:43 UTC",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Safety News",
-  "Title": "Lunch Box brand biscuit sandwiches recalled because of Listeria risk",
-  "Link": "https://www.foodsafetynews.com/2026/11/lunch-box-brand-biscuit-sandwiches-recalled-because-of-listeria-risk",
-  "Retrieved (UTC)": "2026-11-21 05:54 UTC",
-  "Category": "Outbreak"
- },
- {
   "Published (UTC)": "2026-11-21T05:54:42Z",
   "Pathogen": "Escherichia coli (generic)",
   "Event": "Outbreak",
   "Source": "Food Poison Journal",
   "Title": "Three E. coli Outbreaks at a Petting Zoo, a Pumpkin Patch and a State Fair: What We Know and What We Do Not as of November 20",
   "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/three-e-coli-outbreaks-at-a-petting-zoo-a-pumpkin-patch-and-a-state-fair-what-we-know-and-what-we-do-not-as-of-november-20/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-20T06:11:37Z",
-  "Pathogen": "Escherichia coli (generic)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Tufts University Reports Five Illnesses in Suspected E. coli Outbreak Tied to Carmichael Dining Center: What Kind of E. coli, and 12 Questions for Health Officials",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/tufts-university-reports-five-illnesses-in-suspected-e-coli-outbreak-tied-to-carmichael-dining-center-what-kind-of-e-coli-and-12-questions-for-health-officials/",
-  "Retrieved (UTC)": "2026-11-21T20:36:38Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-20T05:02:00Z",
-  "Pathogen": "",
-  "Event": "Alert",
-  "Source": "Food Safety News",
-  "Title": "New Zealand issues chicken washing reminder",
-  "Link": "https://www.foodsafetynews.com/2026/11/new-zealand-issues-chicken-washing-reminder/",
   "Retrieved (UTC)": "2026-11-21T20:36:38Z",
   "Category": ""
  },

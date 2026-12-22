@@ -1,5 +1,125 @@
 [
  {
+  "Published (UTC)": "2026-12-22 17:57 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "EUDR: With one week to go, is industry ready?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/eudr-is-industry-ready",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 16:29 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Top 10 Outbreaks of 2026: Number 8 Sierra Nevada Raw Cheese",
+  "Link": "https://foodpoisoningbulletin.com/2026/top-10-outbreaks-of-2026-number-8-sierra-nevada-raw-cheese",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-22 14:29 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Food industry welcomes 2026 Farm Bill, but SNAP concerns remain",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/2026-farm-bill-key-changes-for-the-food-industry",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 14:28 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "New York joins growing push to reform food labeling and public purchasing",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/new-york-advances-food-labeling-and-sourcing-reforms",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 14:22 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Nestlé marks 135 years of an icon",
+  "Link": "https://www.confectionerynews.com/Article/2026/12/22/nestle-celebrates-135-years-of-allens-confectionery-brand",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 11:10 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "5 things Beyond Meat’s outgoing CEO told us before exit",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/beyond-meats-ethan-brown-on-the-future-of-plant-based",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 09:49 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Battle of the Trends 2027: Contenders Announced",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/food-and-beverage-trends-2027-three-battles-shaping-the-industry",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 09:20 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "EFSA",
+  "Title": "Assessment of a feed additive consisting of a natural mixture of dolomite plus magnesite and magnesium-phyllosilicates (1g598) for dairy cows and other ruminants for dairy production, weaned piglets and pigs for fattening for the renewal of its…",
+  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.11132",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 09:06 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Microplastics in milk: How can dairy cut exposure?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/microplastics-in-milk-how-can-dairy-cut-exposure",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 09:01 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Top 10 India stories in 2026",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/top-10-india-stories-in-2026",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 08:17 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "PPWR: Is it safe to replace single-use plastic packaging for fresh produce?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/ppwr-safety-risks-around-single-use-plastic-reduction",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-22 08:14 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "Nestlé, Mars, Danone and Unilever: What were the biggest brand stories of the year?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/22/most-read-food-and-drink-brand-stories-of-2026",
+  "Retrieved (UTC)": "2026-12-22 18:50 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-22 05:05 UTC",
   "Pathogen": "Salmonella spp.",
   "Event": "Outbreak",

@@ -60,6 +60,16 @@
   "Category": "Regulatory"
  },
  {
+  "Published (UTC)": "2026-12-22 10:00 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "News",
+  "Source": "Food Safety Magazine",
+  "Title": "Salmonella, E. coli Can Survive on Dried Apples for Up to Two Years, Study Finds",
+  "Link": "https://www.food-safety.com/articles/12119-salmonella-e-coli-can-survive-on-dried-apples-for-up-to-two-years-study-finds",
+  "Retrieved (UTC)": "2026-12-23 05:00 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-22 09:49 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -5777,6 +5787,96 @@
   "Title": "organicgirl bagged salads recalled because of Listeria contamination",
   "Link": "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/",
   "Retrieved (UTC)": "2026-12-20T08:35:47Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-22T15:18:07Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "FDA’s Outbreak Table Now Prints USDA 2027-03 on the Salmonella Bareilly Row. That Makes Three Active USDA Investigations for Fiscal 2027, and None of the Three Has a Food, a State or, on USDA’s Side, ",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fdas-outbreak-table-now-prints-usda-2027-03-on-the-salmonella-bareilly-row-that-makes-three-active-usda-investigations-for-fiscal-2027-and-none-of-the-three-has-a-food-a-state-or/",
+  "Retrieved (UTC)": "2026-12-22T20:28:39Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-22T15:16:05Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Raley’s Fruit Cocktail Recalled for Lead: 15-Ounce Cans, Lot 6FCB 04 D2215, Best By September 1, 2028, Sold at Raley’s, Bel Air and Nob Hill in California and Nevada From August 10 to December 9. The ",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/raleys-fruit-cocktail-recalled-for-lead-15-ounce-cans-lot-6fcb-04-d2215-best-by-september-1-2028-sold-at-raleys-bel-air-and-nob-hill-in-california-and-nevada-from-august-10-to/",
+  "Retrieved (UTC)": "2026-12-22T20:28:39Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-20T23:08:15Z",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "organicgirl bagged salads recalled because of Listeria contamination",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/",
+  "Retrieved (UTC)": "2026-12-22T20:28:39Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-20T18:58:12Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "GoMacro Recalled Its Cherries + Berries Bars Because Customers Kept Finding Cherry Pits. Its Own Notice Says So. The People Eating the Bars Were the Detection System.",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/gomacro-recalled-its-cherries-berries-bars-because-customers-kept-finding-cherry-pits-its-own-notice-says-so-the-people-eating-the-bars-were-the-detection-system/",
+  "Retrieved (UTC)": "2026-12-22T20:28:39Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-22T05:07:00Z",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Publisher's Platform: 12 Days of Christmas outbreaks",
+  "Link": "https://www.foodsafetynews.com/2026/12/publishers-platform-12-days-of-christmas-outbreaks/",
+  "Retrieved (UTC)": "2026-12-22T20:28:40Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-22T02:06:22Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Raley's recalls fruit cocktail because of high levels of lead",
+  "Link": "https://www.foodsafetynews.com/2026/12/raleys-recalls-fruit-cocktail-because-of-high-levels-of-lead/",
+  "Retrieved (UTC)": "2026-12-22T20:28:40Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-21T05:06:00Z",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Diamond Shruumz indictment: Three charged over 'mushroom' chocolates tied to 180 illnesses",
+  "Link": "https://www.foodsafetynews.com/2026/12/diamond-shruumz-indictment-three-charged-over-mushroom-chocolates-tied-to-180-illnesses/",
+  "Retrieved (UTC)": "2026-12-22T20:28:40Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-21T05:04:00Z",
+  "Pathogen": "",
+  "Event": "Enforcement",
+  "Source": "Food Safety News",
+  "Title": "FDA finds live frog in sprout processing facility with history of food safety violations",
+  "Link": "https://www.foodsafetynews.com/2026/12/fda-finds-live-frog-in-sprout-processing-facility-with-history-of-food-safety-violations/",
+  "Retrieved (UTC)": "2026-12-22T20:28:40Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-21T05:03:00Z",
+  "Pathogen": "",
+  "Event": "Alert",
+  "Source": "Food Safety News",
+  "Title": "Toxic seed discovery prompts pâté alert",
+  "Link": "https://www.foodsafetynews.com/2026/12/toxic-seed-discovery-prompts-pate-alert/",
+  "Retrieved (UTC)": "2026-12-22T20:28:40Z",
   "Category": ""
  }
 ]

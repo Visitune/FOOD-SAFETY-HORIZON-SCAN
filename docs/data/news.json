@@ -1,5 +1,45 @@
 [
  {
+  "Published (UTC)": "2026-12-24 05:06 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
+  "Link": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues",
+  "Retrieved (UTC)": "2026-12-24 05:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-24 05:04 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "UK records one death in mango Salmonella outbreak",
+  "Link": "https://www.foodsafetynews.com/2026/12/uk-records-one-death-in-mango-salmonella-outbreak",
+  "Retrieved (UTC)": "2026-12-24 05:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-24 05:02 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Illness",
+  "Source": "Food Safety News",
+  "Title": "Proper cooking temperature can reduce foodborne illnesses",
+  "Link": "https://www.foodsafetynews.com/2026/12/proper-cooking-temperature-can-reduce-lasting-foodborne-illnesses",
+  "Retrieved (UTC)": "2026-12-24 05:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-24 01:52 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Dried fish recalled because of botulism risk",
+  "Link": "https://www.foodsafetynews.com/2026/12/dried-fish-recalled-because-of-botulism-risk-2",
+  "Retrieved (UTC)": "2026-12-24 05:07 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-23 15:59 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -4990,46 +5030,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-24 05:01 UTC",
-  "Pathogen": "Norovirus",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "Korean health agency warns of rising norovirus risk",
-  "Link": "https://www.foodsafetynews.com/2026/11/korean-health-agency-warns-of-rising-norovirus-risk",
-  "Retrieved (UTC)": "2026-11-24 08:44 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-24 04:47 UTC",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Prime Food Dried Herring Recalled For Possible Botulism",
-  "Link": "https://foodpoisoningbulletin.com/2026/prime-food-dried-herring-recalled-for-possible-botulism",
-  "Retrieved (UTC)": "2026-11-24 08:44 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-23T05:03:00Z",
-  "Pathogen": "",
-  "Event": "Alert",
-  "Source": "Food Safety News",
-  "Title": "FDA flags sanitation, allergen and labeling problems at noodle maker and supplement company",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-flags-sanitation-allergen-and-labeling-problems-at-noodle-maker-and-supplement-company/",
-  "Retrieved (UTC)": "2026-11-24T01:45:16Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-23T05:02:00Z",
-  "Pathogen": "",
-  "Event": "Alert",
-  "Source": "Food Safety News",
-  "Title": "FDA reinforces import rules on soft cheese, fish, pet treats and more",
-  "Link": "https://www.foodsafetynews.com/2026/11/fda-reinforces-import-rules-on-soft-cheese-fish-pet-treats-and-more/",
-  "Retrieved (UTC)": "2026-11-24T01:45:16Z",
-  "Category": ""
- },
- {
   "Published (UTC)": "2026-11-28T18:38:16Z",
   "Pathogen": "",
   "Event": "Recall",
@@ -5897,6 +5897,36 @@
   "Title": "Trader Joe's burritos recalled because of consumer complaint about undeclared allergen",
   "Link": "https://www.foodsafetynews.com/2026/12/trader-joes-burritos-recalled-because-of-consumer-complaint-about-undeclared-allergen/",
   "Retrieved (UTC)": "2026-12-23T08:58:47Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-23T16:37:43Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "FDA Added a Salmonella Muenster Outbreak to Its Table on December 22: Four Sick, No Food Named, Traceback, Inspection and Sampling Already Under Way. The Bareilly File Is Up to 10, Two Enteritidis Out",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fda-added-a-salmonella-muenster-outbreak-to-its-table-on-december-22-four-sick-no-food-named-traceback-inspection-and-sampling-already-under-way-the-bareilly-file-is-up-to-10-two-enter/",
+  "Retrieved (UTC)": "2026-12-23T20:01:36Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-23T16:35:06Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "FDA’s Evergreen Sprouts Abstract Says CORE Knew About the Salmonella Cluster on August 25, Fifteen Days Before Any Federal Notice, and Names Microgreens as a Vehicle Nobody Ever Recalled. The New Zeal",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fdas-evergreen-sprouts-abstract-says-core-knew-about-the-salmonella-cluster-on-august-25-fifteen-days-before-any-federal-notice-and-names-microgreens-as-a-vehicle-nobody-ever-reca/",
+  "Retrieved (UTC)": "2026-12-23T20:01:36Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-23T16:33:04Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples, and the Seventh and Eighth Rounds of Oysters Came Back Positive Too. CDC Closed the Outbreak Nine Days Later. The River I",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/virginia-found-salmonella-in-eight-of-ten-little-wicomico-river-water-samples-and-the-seventh-and-eighth-rounds-of-oysters-came-back-positive-too-cdc-closed-the-outbreak-nine-days-later-t/",
+  "Retrieved (UTC)": "2026-12-23T20:01:36Z",
   "Category": ""
  }
 ]

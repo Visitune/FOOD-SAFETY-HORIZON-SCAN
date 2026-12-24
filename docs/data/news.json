@@ -1,5 +1,45 @@
 [
  {
+  "Published (UTC)": "2026-12-24 14:15 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Navigator",
+  "Title": "From regulatory scrutiny to retail price wars: What’s next for food and beverage?",
+  "Link": "https://www.foodnavigator.com/Article/2026/12/24/upfs-costco-price-cuts-and-mintels-2027-predictions",
+  "Retrieved (UTC)": "2026-12-24 18:23 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-24 14:03 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "RAWR Chicken Eats Frozen Cat Food Recalled For Salmonella",
+  "Link": "https://foodpoisoningbulletin.com/2026/rawr-chicken-eats-frozen-cat-food-recalled-for-salmonella",
+  "Retrieved (UTC)": "2026-12-24 18:23 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-24 13:21 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Two New Salmonella Outbreaks on FDA’s CORE Table",
+  "Link": "https://foodpoisoningbulletin.com/2026/two-new-salmonella-outbreaks-on-fdas-core-table",
+  "Retrieved (UTC)": "2026-12-24 18:23 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-24 12:50 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Top 10 Outbreaks of 2026: Number 6 Clover Hill Soft Cheese",
+  "Link": "https://foodpoisoningbulletin.com/2026/top-10-outbreaks-of-2026-number-6-clover-hill-soft-cheese",
+  "Retrieved (UTC)": "2026-12-24 18:23 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-24 05:06 UTC",
   "Pathogen": "Salmonella spp.",
   "Event": "Outbreak",
@@ -4877,156 +4917,6 @@
   "Title": "D & M Smoked Fish Cold Smoked Sprats Recalled For Botulism",
   "Link": "https://foodpoisoningbulletin.com/2026/d-m-smoked-fish-cold-smoked-sprats-recalled-for-botulism",
   "Retrieved (UTC)": "2026-11-25 07:19 UTC",
-  "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-11-24 16:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Why Mondelēz’s unwanted brands make sense for Princes",
-  "Link": "https://www.bakeryandsnacks.com/Article/2026/11/24/princes-mondelez-80m-deal-the-strategy-behind-the-acquisition",
-  "Retrieved (UTC)": "2026-11-25 21:10 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 15:45 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Barry Callebaut expands global footprint as chocolate demand grows",
-  "Link": "https://www.confectionerynews.com/Article/2026/11/24/barry-callebaut-expands-global-footprint-as-chocolate-giant-focuses-on-growth",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 14:44 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Why food companies need a stronger story behind price increases",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/24/why-food-companies-need-more-transparency-around-price-increases",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 14:38 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Shoppers turn to e-commerce and early deals ahead of holiday season",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/24/consumers-to-spend-more-shop-earlier-this-holiday-season-deloitte-finds",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 14:34 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Walmart rolls back prices as Target remakes the food aisle",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/24/walmart-and-target-grocery-strategies-drive-q3-growth",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 13:54 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Maldon can’t afford to bury its head in the salt",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/24/why-the-maldon-salt-backlash-is-a-warning-for-food-brands",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 12:02 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Digital twins are transforming food and drink",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/24/digital-twins-transform-food-and-beverage-manufacturing",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 10:26 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Pétards et feux d’artifice : quels sont les risques ?",
-  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/petards-et-feux-dartifice-quels-sont-les-risques",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 10:00 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Les signes officiels de la qualité et de l’origine des produits alimentaires",
-  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-signes-officiels-de-la-qualite-et-de-lorigine-des-produits-alimentaires",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 09:59 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Beyond the gym: Why creatine is finding its way into everyday beverages",
-  "Link": "https://www.beveragedaily.com/Article/2026/11/24/beyond-the-gym-creatines-move-into-everyday-drinks",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 09:43 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "ANSES",
-  "Title": "L'Anses au Salon des Maires et des Collectivités locales 2026",
-  "Link": "https://www.anses.fr/fr/actualite/lanses-salon-maires-collectivites-locales-2026",
-  "Retrieved (UTC)": "2026-11-18 06:14 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 08:44 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "South Africa’s superfoods: Can untapped gold turn a profit?",
-  "Link": "https://www.bakeryandsnacks.com/Article/2026/11/24/south-africas-superfoods-baobab-marula-and-rooibos",
-  "Retrieved (UTC)": "2026-11-24 21:58 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 08:15 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Coca-Cola bottler placed under EU antitrust investigation",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/24/eu-launches-antitrust-probe-into-coca-cola-bottler-ccep",
-  "Retrieved (UTC)": "2026-11-24 08:44 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 08:04 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Dairy sector welcomes EU-UK deal but urges clarity on implementation",
-  "Link": "https://www.dairyreporter.com/Article/2026/11/24/dairy-sector-welcomes-eu-uk-deal-but-urges-clarity-on-implementation",
-  "Retrieved (UTC)": "2026-11-25 21:10 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-24 05:21 UTC",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Recall",
-  "Source": "Food Poisoning Bulletin",
-  "Title": "Prime Food Dried Croaker Fish Recalled For Possible Botulism",
-  "Link": "https://foodpoisoningbulletin.com/2026/prime-food-dried-croaker-fish-recalled-for-possible-botulism",
-  "Retrieved (UTC)": "2026-11-24 08:44 UTC",
   "Category": "Outbreak"
  },
  {

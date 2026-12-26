@@ -1,5 +1,25 @@
 [
  {
+  "Published (UTC)": "2026-12-26 02:27 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Two dairies recall raw milk",
+  "Link": "https://www.foodsafetynews.com/2026/12/two-dairies-recall-raw-milk",
+  "Retrieved (UTC)": "2026-12-26 04:51 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-26 02:03 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Pear and apple sauce and tomato relish recalled because of botulism risk",
+  "Link": "https://www.foodsafetynews.com/2026/12/pear-and-apple-sauce-and-tomato-relish-recalled-because-of-botulism-risk",
+  "Retrieved (UTC)": "2026-12-26 04:51 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-25 15:37 UTC",
   "Pathogen": "Clostridium botulinum",
   "Event": "Recall",
@@ -4760,26 +4780,6 @@
   "Category": "Outbreak"
  },
  {
-  "Published (UTC)": "2026-11-26 02:49 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Colours and flavours: How APAC is shaping the next wave of food innovation",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/26/colours-and-flavours-how-apac-is-shaping-the-next-wave-of-food-innovation",
-  "Retrieved (UTC)": "2026-11-26 07:08 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-26 02:48 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Calbee takes Harvest Snaps into US mainstream snack aisle",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/26/calbee-takes-harvest-snaps-into-us-mainstream-snack-aisle",
-  "Retrieved (UTC)": "2026-11-26 07:08 UTC",
-  "Category": "Regulatory"
- },
- {
   "Published (UTC)": "2026-11-28T18:38:16Z",
   "Pathogen": "",
   "Event": "Recall",
@@ -4816,46 +4816,6 @@
   "Source": "Food Poison Journal",
   "Title": "Inspectors Found Salmonella in 43 Percent of Butterball’s Ground Turkey. The Federal Standard Is 13.5 Percent, and Nothing Happens to a Plant That Fails It.",
   "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/inspectors-found-salmonella-in-43-percent-of-butterballs-ground-turkey-the-federal-standard-is-13-5-percent-and-nothing-happens-to-a-plant-that-fails-it/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-25T15:23:01Z",
-  "Pathogen": "Escherichia coli (generic)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Ohio University E. coli Outbreak Holds at 17 Confirmed Cases: Health Department Calls It an “Isolated Exposure Event,” Says Campus Risk Is Low, Still Names No Source, and Will Not Post Another Update ",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/ohio-university-e-coli-outbreak-holds-at-17-confirmed-cases-health-department-calls-it-an-isolated-exposure-event-says-campus-risk-is-low-still-names-no-source-and-wil/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-25T15:21:39Z",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "Recall",
-  "Source": "Food Poison Journal",
-  "Title": "USDA Added Four Granna’s Frozen Meals Delivered to Homebound Seniors to the Biscuit Listeria Alert. It Is an Alert, Not a Recall, the Best-By Dates Run to October 2027, and C.H. Guenther & Son Still H",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/usda-added-four-grannas-frozen-meals-delivered-to-homebound-seniors-to-the-biscuit-listeria-alert-it-is-an-alert-not-a-recall-the-best-by-dates-run-to-october-2027-and-c-h-guen/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-25T15:17:16Z",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Recall",
-  "Source": "Food Poison Journal",
-  "Title": "Prime Food Processing Recalls Dried Croaker Fish and Dried Herring Fish for Botulism Risk: 425 Cases of Uneviscerated Fish Sold at Asian Grocery Stores in 31 States, the Second Recall of the Same Herr",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/prime-food-processing-recalls-dried-croaker-fish-and-dried-herring-fish-for-botulism-risk-425-cases-of-uneviscerated-fish-sold-at-asian-grocery-stores-in-31-states-the-second-recall-of-the-same-herr/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-25T15:14:41Z",
-  "Pathogen": "Salmonella",
-  "Event": "News",
-  "Source": "Food Poison Journal",
-  "Title": "Virginia’s Fifth Round of Little Wicomico Oyster Tests Is Positive for Salmonella: Five Rounds Since October 13, Zero Clean, and the River Cannot Reopen Before the Company’s December 11 Court Date",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/virginias-fifth-round-of-little-wicomico-oyster-tests-is-positive-for-salmonella-five-rounds-since-october-13-zero-clean-and-the-river-cannot-reopen-before-the-companys-decem/",
   "Retrieved (UTC)": "2026-12-01T04:48:51Z",
   "Category": ""
  },
@@ -5707,6 +5667,36 @@
   "Title": "Church Brothers recalls bagged salad because of undeclared egg",
   "Link": "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/",
   "Retrieved (UTC)": "2026-12-24T20:03:52Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-25T02:34:34Z",
+  "Pathogen": "Escherichia coli (generic)",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Two Washington Raw Milk Dairies Recalled Milk Nine Days Apart: True North Creamery for E. coli, Cowlitz Hill Guernseys With No Reason Given",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/two-washington-raw-milk-dairies-recalled-milk-nine-days-apart-true-north-creamery-for-e-coli-cowlitz-hill-guernseys-with-no-reason-given/",
+  "Retrieved (UTC)": "2026-12-25T19:58:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-25T00:34:52Z",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Ballerina Farm Recalls Tomato Relish and Chunky Pear & Apple Sauce Over Botulism Risk",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/ballerina-farm-recalls-tomato-relish-and-chunky-pear-apple-sauce-over-botulism-risk/",
+  "Retrieved (UTC)": "2026-12-25T19:58:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-25T05:05:00Z",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "Keep the holiday meal safe for the day after with leftover food safety",
+  "Link": "https://www.foodsafetynews.com/2026/12/keep-the-holiday-meal-safe-for-the-day-after-with-leftover-food-safety/",
+  "Retrieved (UTC)": "2026-12-25T19:58:02Z",
   "Category": ""
  }
 ]

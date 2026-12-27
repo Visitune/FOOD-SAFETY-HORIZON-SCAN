@@ -4430,66 +4430,6 @@
   "Category": "Regulatory"
  },
  {
-  "Published (UTC)": "2026-11-27 16:16 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "Amende de 40 200 € à l'encontre de l'hypermarché E.LECLERC de SAINT DIZIER (52100) pour défaut d'affichage des prix.",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-40-200-eur-lencontre-de-lhypermarche-eleclerc-de-saint-dizier-52100-pour-defaut",
-  "Retrieved (UTC)": "2026-11-27 20:45 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-27 16:13 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "GLP-1s could reshape the global food system",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/27/glp-1s-could-reshape-food-system-globally",
-  "Retrieved (UTC)": "2026-11-27 20:45 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-27 15:05 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Outbreak",
-  "Source": "Food Navigator",
-  "Title": "Hotel Chocolat issues recall following suspected contamination",
-  "Link": "https://www.confectionerynews.com/Article/2026/11/27/mars-owned-hotel-chocolat-recalls-pistachio-chocolates-over-salmonella-concerns",
-  "Retrieved (UTC)": "2026-11-27 20:45 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-27 11:35 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "105th Management Board Web meeting",
-  "Link": "https://www.efsa.europa.eu/en/events/105th-management-board-web-meeting",
-  "Retrieved (UTC)": "2026-11-27 20:45 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-27 11:07 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Nestlé tests wearable tech to power personalised nutrition",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition",
-  "Retrieved (UTC)": "2026-11-27 20:45 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-11-27 05:50 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Middle East Focus: Chocolake, dairy rankings and Saudi halal",
-  "Link": "https://www.foodnavigator.com/Article/2026/11/27/middle-east-focus-chocolake-dairy-rankings-and-saudi-halal",
-  "Retrieved (UTC)": "2026-11-27 07:03 UTC",
-  "Category": "Regulatory"
- },
- {
   "Published (UTC)": "2026-11-28T18:38:16Z",
   "Pathogen": "",
   "Event": "Recall",
@@ -4506,26 +4446,6 @@
   "Source": "Food Poison Journal",
   "Title": "Laub’s Hay Cube Recall Expands to 400 Tons Over Botulism Risk After Horse and Goat Deaths",
   "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/laubs-hay-cube-recall-expands-to-400-tons-over-botulism-risk-after-horse-and-goat-deaths/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-26T18:39:42Z",
-  "Pathogen": "Shiga toxin-producing E. coli (STEC)",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "FDA Closed the Trader Joe’s Chicken Wrap E. coli O157:H7 File on November 25 at 51 Sick. Nine Weeks, Two Agencies, and the Brand Never Appeared on FDA’s Page.",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fda-closed-the-trader-joes-chicken-wrap-e-coli-o157h7-file-on-november-25-at-51-sick-nine-weeks-two-agencies-and-the-brand-never-appeared-on-fdas-page/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-26T18:35:51Z",
-  "Pathogen": "Salmonella",
-  "Event": "Recall",
-  "Source": "Food Poison Journal",
-  "Title": "Inspectors Found Salmonella in 43 Percent of Butterball’s Ground Turkey. The Federal Standard Is 13.5 Percent, and Nothing Happens to a Plant That Fails It.",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/inspectors-found-salmonella-in-43-percent-of-butterballs-ground-turkey-the-federal-standard-is-13-5-percent-and-nothing-happens-to-a-plant-that-fails-it/",
   "Retrieved (UTC)": "2026-12-01T04:48:51Z",
   "Category": ""
  },

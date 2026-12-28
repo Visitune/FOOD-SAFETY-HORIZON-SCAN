@@ -1,5 +1,65 @@
 [
  {
+  "Published (UTC)": "2026-12-28 11:22 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Modèles de lettres : démarchage, vente, contrats et livraisons",
+  "Link": "https://www.economie.gouv.fr/dgccrf/comprendre-la-dgccrf/publications-et-kits-de-communication/modeles-de-lettres-demarchage-vente-contrats-et-livraisons",
+  "Retrieved (UTC)": "2026-12-28 22:02 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-28 10:35 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Calbasu-Calbasu Dried Ghoinnya Fish Recalled For Possible Botulism",
+  "Link": "https://foodpoisoningbulletin.com/2026/calbasu-calbasu-dried-ghoinnya-fish-recalled-for-possible-botulism",
+  "Retrieved (UTC)": "2026-12-28 22:02 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-28 10:18 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "True North Creamery in WA Recalls Raw Milk For Possible E. coli",
+  "Link": "https://foodpoisoningbulletin.com/2026/true-north-creamery-in-wa-recalls-raw-milk-for-possible-e-coli",
+  "Retrieved (UTC)": "2026-12-28 22:02 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-28 10:06 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Top 10 Outbreaks of 2026: Number 4 is Midwest Poultry Salmonella Eggs",
+  "Link": "https://foodpoisoningbulletin.com/2026/top-10-outbreaks-of-2026-number-4-is-midwest-poultry-salmonella-eggs",
+  "Retrieved (UTC)": "2026-12-28 22:02 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-28 09:46 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Soldes d’hiver 2027 : nos conseils pour des achats avisés",
+  "Link": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/soldes-dhiver-2027-nos-conseils-pour-des-achats-avises",
+  "Retrieved (UTC)": "2026-12-28 22:02 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-28 09:20 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Consommation : ce qui va changer en 2027",
+  "Link": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/consommation-ce-qui-va-changer-en-2027",
+  "Retrieved (UTC)": "2026-12-28 22:02 UTC",
+  "Category": "Regulatory"
+ },
+ {
   "Published (UTC)": "2026-12-28 05:00 UTC",
   "Pathogen": "Cyclospora",
   "Event": "Outbreak",

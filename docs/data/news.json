@@ -1,5 +1,15 @@
 [
  {
+  "Published (UTC)": "2026-12-29 05:05 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "Mother tells story of her daughter's botulism poisoning; asks ByHeart owners to take responsibility",
+  "Link": "https://www.foodsafetynews.com/2026/12/mother-tells-story-of-her-daughters-botulism-poisoning-asks-byheart-owners-to-take-responsibility",
+  "Retrieved (UTC)": "2026-12-29 06:10 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-28 11:22 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -4500,52 +4510,12 @@
   "Category": "Regulatory"
  },
  {
-  "Published (UTC)": "2026-11-28T18:38:16Z",
-  "Pathogen": "",
-  "Event": "Recall",
-  "Source": "Food Poison Journal",
-  "Title": "Kayem Foods Recalls 1.58 Million Pounds of Hot Dogs, Bacon and Deli Meats Over Temperature Abuse",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/kayem-foods-recalls-1-58-million-pounds-of-hot-dogs-bacon-and-deli-meats-over-temperature-abuse/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-28T18:36:12Z",
-  "Pathogen": "Clostridium botulinum",
-  "Event": "Outbreak",
-  "Source": "Food Poison Journal",
-  "Title": "Laub’s Hay Cube Recall Expands to 400 Tons Over Botulism Risk After Horse and Goat Deaths",
-  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/laubs-hay-cube-recall-expands-to-400-tons-over-botulism-risk-after-horse-and-goat-deaths/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
   "Published (UTC)": "2026-11-30T05:03:00Z",
   "Pathogen": "",
   "Event": "Alert",
   "Source": "Food Safety News",
   "Title": "FDA cites 10 food importers for failures to verify foreign suppliers",
   "Link": "https://www.foodsafetynews.com/2026/11/fda-cites-10-food-importers-for-failures-to-verify-foreign-suppliers/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-28T16:02:44Z",
-  "Pathogen": "",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Publisher's Platform: A Tip of the Pen to Jack Guzewich: The Case for a National Food Safety Board, and What I Would Add to It",
-  "Link": "https://www.foodsafetynews.com/2026/11/publishers-platform-a-tip-of-the-pen-to-jack-guzewich-the-case-for-a-national-food-safety-board-and-what-i-would-add-to-it/",
-  "Retrieved (UTC)": "2026-12-01T04:48:51Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-11-28T05:31:56Z",
-  "Pathogen": "",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "More than a dozen hospitalized after medical center luncheon",
-  "Link": "https://www.foodsafetynews.com/2026/11/more-than-a-dozen-hospitalized-after-medical-center-luncheon/",
   "Retrieved (UTC)": "2026-12-01T04:48:51Z",
   "Category": ""
  },

@@ -1,5 +1,55 @@
 [
  {
+  "Published (UTC)": "2026-12-31 05:05 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Four jailed after deadly botulism outbreak in Russia",
+  "Link": "https://www.foodsafetynews.com/2026/12/four-jailed-after-deadly-botulism-outbreak-in-russia",
+  "Retrieved (UTC)": "2026-12-31 05:18 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-31 05:03 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Listeria outbreak traced to cheese",
+  "Link": "https://www.foodsafetynews.com/2026/12/listeria-outbreak-traced-to-cheese",
+  "Retrieved (UTC)": "2026-12-31 05:18 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-31 05:01 UTC",
+  "Pathogen": "Salmonella spp.",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "Italian outbreaks hit decade high",
+  "Link": "https://www.foodsafetynews.com/2026/12/italian-outbreaks-hit-decade-high",
+  "Retrieved (UTC)": "2026-12-31 05:18 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-31 03:24 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Point Reyes Farmstead Soft Cheese Recalled In Listeria Outbreak",
+  "Link": "https://foodpoisoningbulletin.com/2026/point-reyes-farmstead-soft-cheese-recalled-in-listeria-outbreak",
+  "Retrieved (UTC)": "2026-12-31 05:18 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-31 01:44 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Point Reyes Farmstead Soft Cheese Listeria Outbreak Sickens Two",
+  "Link": "https://foodpoisoningbulletin.com/2026/point-reyes-farmstead-soft-cheese-listeria-outbreak-sickens-two",
+  "Retrieved (UTC)": "2026-12-31 05:18 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-30 12:27 UTC",
   "Pathogen": "Listeria monocytogenes",
   "Event": "Recall",
@@ -5247,6 +5297,86 @@
   "Title": "27 tons of frozen pizza recalled after consumer complaints about plastic",
   "Link": "https://www.foodsafetynews.com/2026/12/27-tons-of-frozen-pizza-recalled-after-consumer-complaints-about-plastic/",
   "Retrieved (UTC)": "2026-12-26T08:54:41Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-29T17:19:53Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Washington Told Doctors the Cowlitz Hill Raw Milk Recall Is for Q Fever. The Recall Notice Says “Possible Health Risk,” and the State’s Own Recall Page Says “Bacteria.”",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/washington-told-doctors-the-cowlitz-hill-raw-milk-recall-is-for-q-fever-the-recall-notice-says-possible-health-risk-and-the-states-own-recall-page-says-bacteria/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-29T17:17:09Z",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "New York City Reports 38 Listeria Cases and 11 Deaths Since August 1, With Two Clusters Tied to Hospitals or Nursing Homes: Who Is at Risk, What Foods to Avoid, and the Symptoms to Watch For",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/new-york-city-reports-38-listeria-cases-and-11-deaths-since-august-1-with-two-clusters-tied-to-hospitals-or-nursing-homes-who-is-at-risk-what-foods-to-avoid-and-the-symptoms-to-watch-for/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-30T02:36:04Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "South Asian Food Inc. recalls dried fish because it is uneviscerated",
+  "Link": "https://www.foodsafetynews.com/2026/12/south-asian-food-inc-recalls-dried-fish-because-it-is-uneviscerated/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-30T02:28:20Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Hy-Vee dip recalled because of undeclared egg",
+  "Link": "https://www.foodsafetynews.com/2026/12/hy-vee-dip-recalled-because-of-undeclared-egg/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-29T05:01:00Z",
+  "Pathogen": "",
+  "Event": "Alert",
+  "Source": "Food Safety News",
+  "Title": "Danish authorities issue warning after inspection findings",
+  "Link": "https://www.foodsafetynews.com/2026/12/danish-authorities-issue-warning-after-inspection-findings/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-28T05:06:00Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Publisher's Platform: Dan Flynn never let the MDP die – Neither will I",
+  "Link": "https://www.foodsafetynews.com/2026/12/publishers-platform-dan-flynn-never-let-the-mdp-die-neither-will-i/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-28T05:01:36Z",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "Food Safety News",
+  "Title": "Publisher’s Platform: A food poisoning lawyer looks in your refrigerator",
+  "Link": "https://www.foodsafetynews.com/2026/12/publishers-platform-a-food-poisoning-lawyer-looks-in-your-refrigerator/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-28T05:01:00Z",
+  "Pathogen": "",
+  "Event": "Alert",
+  "Source": "Food Safety News",
+  "Title": "EU report reveals cross-border alerts for November",
+  "Link": "https://www.foodsafetynews.com/2026/12/eu-report-reveals-cross-border-alerts-for-november/",
+  "Retrieved (UTC)": "2026-12-30T20:50:02Z",
   "Category": ""
  }
 ]

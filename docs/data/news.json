@@ -1,5 +1,65 @@
 [
  {
+  "Published (UTC)": "2026-12-31 14:11 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Valentin DUCOM, entrepreneur individuel, enjoint de cesser ses pratiques commerciales trompeuses",
+  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/valentin-ducom-entrepreneur-individuel-enjoint-de-cesser-ses-pratiques-commerciales-trompeuses",
+  "Retrieved (UTC)": "2026-12-31 19:35 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-31 10:58 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "La société ELIOR RESTAURATION FRANCE enjointe de cesser d’induire en erreur les clients de la cantine d’un établissement scolaire",
+  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/la-societe-elior-restauration-france-enjointe-de-cesser-dinduire-en-erreur-les-clients-de-la",
+  "Retrieved (UTC)": "2026-12-31 19:35 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-31 09:30 UTC",
+  "Pathogen": "",
+  "Event": "News",
+  "Source": "DGCCRF",
+  "Title": "Véhicules : que faire en cas de panne sur autoroute ?",
+  "Link": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vehicules-que-faire-en-cas-de-panne-sur-autoroute",
+  "Retrieved (UTC)": "2026-12-31 19:35 UTC",
+  "Category": "Regulatory"
+ },
+ {
+  "Published (UTC)": "2026-12-31 08:52 UTC",
+  "Pathogen": "Clostridium botulinum",
+  "Event": "Recall",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Sea King Dry Suri Cut Fish Recalled For Botulism Risk",
+  "Link": "https://foodpoisoningbulletin.com/2026/sea-king-dry-suri-cut-fish-recalled-for-botulism-risk",
+  "Retrieved (UTC)": "2026-12-31 19:35 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-31 07:30 UTC",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "News",
+  "Source": "Food Safety Magazine",
+  "Title": "The Top Ten Food Safety Scientific Studies of 2026",
+  "Link": "https://www.food-safety.com/articles/12107-the-top-ten-food-safety-scientific-studies-of-2026",
+  "Retrieved (UTC)": "2026-12-31 19:35 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2026-12-31 07:28 UTC",
+  "Pathogen": "Cyclospora",
+  "Event": "Outbreak",
+  "Source": "Food Poisoning Bulletin",
+  "Title": "Top 10 Outbreaks of 2026: Number 1, Taco Bell Lettuce Cyclospora",
+  "Link": "https://foodpoisoningbulletin.com/2026/top-10-outbreaks-of-2026-number-1-taco-bell-lettuce-cyclospora",
+  "Retrieved (UTC)": "2026-12-31 19:35 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-31 05:05 UTC",
   "Pathogen": "Clostridium botulinum",
   "Event": "Outbreak",
@@ -4248,226 +4308,6 @@
   "Link": "https://www.foodsafetynews.com/2026/12/scientific-breakthrough-could-result-in-inexpensive-salmonella-vaccine-for-chickens",
   "Retrieved (UTC)": "2026-12-02 10:16 UTC",
   "Category": "Outbreak"
- },
- {
-  "Published (UTC)": "2026-12-01 17:03 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "UK extends novel foods sandbox with new funding",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/01/uk-extends-novel-foods-sandbox-with-new-funding",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 15:59 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Ad hoc meeting of the EFSA Scientific Network for Risk Assessment in Plant Health (PLH Risk assessment) - Cloned",
-  "Link": "https://www.efsa.europa.eu/en/events/ad-hoc-meeting-efsa-scientific-network-risk-assessment-plant-health-plh-risk-assessment-1",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 15:55 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Are Gen Z and Millennials spending more on food than older generations?",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/gen-z-and-millennial-spending-functional-premium-and-indulgent",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 15:32 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Ad hoc meeting of the EFSA Scientific Network for Risk Assessment in Plant Health (PLH Risk assessment)",
-  "Link": "https://www.efsa.europa.eu/en/events/ad-hoc-meeting-efsa-scientific-network-risk-assessment-plant-health-plh-risk-assessment-0",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 14:22 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "FDA leadership shake-up puts MAHA supporters in key agency positions",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/sara-brenner-returns-as-fda-acting-commissioner",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 13:59 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Global Food Tech Awards judges for Americas heat revealed",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/global-food-tech-awards-unveils-americas-judges-opens-entries",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 13:46 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Safety of spermidine hydrochloride (spermidine-3HCl) produced by genetically engineered Saccharomyces cerevisiae CHRYSPD3 as a novel food pursuant to Regulation (EU) 2015/2283",
-  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.10390",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 13:46 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Safety of Serratiopeptidase (Serratia marcescens NPSC) as a Novel food pursuant to Regulation (EU) 2015/2283",
-  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.10425",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 13:45 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Pest survey card on Tilletia indica",
-  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11344",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 13:44 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "EFSA",
-  "Title": "Pest survey card on Anthonomus grandis",
-  "Link": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11353",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 12:27 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Tate & Lyle-Ingredion merger: How is the deal progressing?",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/what-hurdles-remain-for-ingredion-tate-lyle",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 12:12 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Greencore to double dividend after fast-tracking Bakkavor savings",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/01/greencore-to-double-its-dividend-after-bakkavor-savings-achieved-ahead-of-schedule",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 11:53 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Mondelēz gives Cadbury calendars climate-smart makeover",
-  "Link": "https://www.confectionerynews.com/Article/2026/12/01/mondelez-redesigns-cadbury-advent-calendars-for-easier-recycling",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 10:31 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Nestlé brings baby formula closer to breast milk in industry first",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/nestle-adds-seventh-hmo-to-infant-formula-in-industry-first",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 10:16 UTC",
-  "Pathogen": "",
-  "Event": "Illness",
-  "Source": "Food Navigator",
-  "Title": "Apricot kernel death triggers warning label calls",
-  "Link": "https://www.foodmanufacture.co.uk/Article/2026/12/01/coroner-calls-for-action-as-man-dies-from-apricot-kernel-poisoning",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 10:02 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "DGCCRF",
-  "Title": "La DGCCRF sanctionne une société pour manquements aux règles encadrant le parrainage lié aux services sur actifs numériques",
-  "Link": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/la-dgccrf-sanctionne-une-societe-pour-manquements-aux-regles-encadrant-le-parrainage-lie-aux",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 06:43 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "2025–26 review I: Five shifts changing how food companies compete",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/202526-review-i-five-shifts-changing-how-food-companies-compete",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 06:42 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Japan food innovation: 5 wacky products found at JFEX 2026",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/5-wacky-products-found-at-jfex-2026",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01 06:41 UTC",
-  "Pathogen": "",
-  "Event": "News",
-  "Source": "Food Navigator",
-  "Title": "Hot Right Now: Protein psychology, flavours and Another Cola",
-  "Link": "https://www.foodnavigator.com/Article/2026/12/01/hot-right-now-protein-psychology-flavours-and-another-cola",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Regulatory"
- },
- {
-  "Published (UTC)": "2026-12-01T05:05:00Z",
-  "Pathogen": "Escherichia coli (generic)",
-  "Event": "Outbreak",
-  "Source": "Food Safety News",
-  "Title": "Irish authorities report E. coli outbreak at nursery school",
-  "Link": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school/",
-  "Retrieved (UTC)": "2026-12-01T19:43:50Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-12-01T05:04:00Z",
-  "Pathogen": "",
-  "Event": "Research",
-  "Source": "Food Safety News",
-  "Title": "New CDC research shows almost 1 million illnesses a year come from animal contact",
-  "Link": "https://www.foodsafetynews.com/2026/12/new-research-shows-almost-1-million-illnesses-a-year-come-from-animal-contact/",
-  "Retrieved (UTC)": "2026-12-01T19:43:50Z",
-  "Category": ""
- },
- {
-  "Published (UTC)": "2026-12-01T05:03:00Z",
-  "Pathogen": "Listeria monocytogenes",
-  "Event": "News",
-  "Source": "Food Safety News",
-  "Title": "Listeria, cereulide and E. coli incidents detailed at EU event",
-  "Link": "https://www.foodsafetynews.com/2026/12/listeria-cereulide-and-e-coli-incidents-detailed-at-eu-event/",
-  "Retrieved (UTC)": "2026-12-01T19:43:50Z",
-  "Category": ""
  },
  {
   "Published (UTC)": "2026-12-02T05:05:00Z",

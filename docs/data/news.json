@@ -1,5 +1,25 @@
 [
  {
+  "Published (UTC)": "2027-01-01 05:06 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Dutch E. coli outbreak sickens 26 people",
+  "Link": "https://www.foodsafetynews.com/2027/01/dutch-e-coli-outbreak-sickens-26-people",
+  "Retrieved (UTC)": "2027-01-01 05:41 UTC",
+  "Category": "Outbreak"
+ },
+ {
+  "Published (UTC)": "2027-01-01 05:05 UTC",
+  "Pathogen": "E. coli / STEC",
+  "Event": "Illness",
+  "Source": "Food Safety News",
+  "Title": "In honor of Doug Powell’s 'Don’t Eat Poop' campaign",
+  "Link": "https://www.foodsafetynews.com/2027/01/in-honor-of-doug-powells-dont-eat-poop",
+  "Retrieved (UTC)": "2027-01-01 05:41 UTC",
+  "Category": "Outbreak"
+ },
+ {
   "Published (UTC)": "2026-12-31 14:11 UTC",
   "Pathogen": "",
   "Event": "News",
@@ -4300,16 +4320,6 @@
   "Category": "Regulatory"
  },
  {
-  "Published (UTC)": "2026-12-02 05:04 UTC",
-  "Pathogen": "Salmonella spp.",
-  "Event": "Illness",
-  "Source": "Food Safety News",
-  "Title": "Scientific breakthrough could result in inexpensive Salmonella vaccine for chickens",
-  "Link": "https://www.foodsafetynews.com/2026/12/scientific-breakthrough-could-result-in-inexpensive-salmonella-vaccine-for-chickens",
-  "Retrieved (UTC)": "2026-12-02 10:16 UTC",
-  "Category": "Outbreak"
- },
- {
   "Published (UTC)": "2026-12-02T05:05:00Z",
   "Pathogen": "",
   "Event": "Alert",
@@ -5217,6 +5227,66 @@
   "Title": "EU report reveals cross-border alerts for November",
   "Link": "https://www.foodsafetynews.com/2026/12/eu-report-reveals-cross-border-alerts-for-november/",
   "Retrieved (UTC)": "2026-12-30T20:50:02Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-31T14:31:45Z",
+  "Pathogen": "Salmonella",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "FDA Warned a Puerto Rico Egg Farm Twice in 15 Months: Salmonella in the Henhouses Matched Four Human Illnesses, Eggs Were Held at 57 Degrees, and No Eggs Have Been Recalled",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/fda-warned-a-puerto-rico-egg-farm-twice-in-15-months-salmonella-in-the-henhouses-matched-four-human-illnesses-eggs-were-held-at-57-degrees-and-no-eggs-have-been-recalled/",
+  "Retrieved (UTC)": "2026-12-31T20:58:52Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-31T14:11:38Z",
+  "Pathogen": "Salmonella",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "McHenry County, Illinois Confirms a November Salmonella Outbreak. Its Own Report Showed 15 Cases on December 1. Four Weeks Later There Is Still No Source, No Setting and No Public Notice.",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/mchenry-county-illinois-confirms-a-november-salmonella-outbreak-its-own-report-showed-15-cases-on-december-1-four-weeks-later-there-is-still-no-source-no-setting-and-no-public-notice/",
+  "Retrieved (UTC)": "2026-12-31T20:58:52Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-31T14:01:05Z",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Recall",
+  "Source": "Food Poison Journal",
+  "Title": "Suspiros Cakes Listeria Recall Expanded: Two More Lot Codes, Sold December 9 to 14 in Arizona and California",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/suspiros-cakes-listeria-recall-expanded-two-more-lot-codes-sold-december-9-to-14-in-arizona-and-california/",
+  "Retrieved (UTC)": "2026-12-31T20:58:52Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-31T07:16:03Z",
+  "Pathogen": "Listeria monocytogenes",
+  "Event": "Outbreak",
+  "Source": "Food Poison Journal",
+  "Title": "Hospitalized in California and Rhode Island with Listeria. Batch Numbers, Best By Dates, Symptoms to Watch For, and Why “No Illnesses Reported” Is Not the Same as No Illnesses.",
+  "Link": "https://www.foodpoisonjournal.com/food-poisoning-information/hospitalized-in-california-and-rhode-island-batch-numbers-best-by-dates-symptoms-to-watch-for-and-why-no-illnesses-reported-is-not-the-same-as-no-illnesses/",
+  "Retrieved (UTC)": "2026-12-31T20:58:52Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-31T05:06:00Z",
+  "Pathogen": "",
+  "Event": "Outbreak",
+  "Source": "Food Safety News",
+  "Title": "Publisher's Platform: The outbreaks of 2026 that never got a name from FDA",
+  "Link": "https://www.foodsafetynews.com/2026/12/publishers-platform-the-outbreaks-of-2026-that-never-got-a-name-from-fda/",
+  "Retrieved (UTC)": "2026-12-31T20:58:53Z",
+  "Category": ""
+ },
+ {
+  "Published (UTC)": "2026-12-31T02:08:45Z",
+  "Pathogen": "",
+  "Event": "Recall",
+  "Source": "Food Safety News",
+  "Title": "Sandwiches recalled because of undeclared sesame, eggs",
+  "Link": "https://www.foodsafetynews.com/2026/12/sandwiches-recalled-because-of-undeclared-sesame-eggs/",
+  "Retrieved (UTC)": "2026-12-31T20:58:53Z",
   "Category": ""
  }
 ]

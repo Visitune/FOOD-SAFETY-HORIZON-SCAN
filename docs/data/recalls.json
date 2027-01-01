@@ -1,5 +1,21 @@
 [
  {
+  "Date": "2026-12-30",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Spain | Notifying: Spain",
+  "Brand": "—",
+  "Product": "Bacillus cereus en harina de Boletus edulis///Bacillus cereus in Boletus edulis flour",
+  "Pathogen": "Bacillus cereus",
+  "Reason": "Bacillus cereus en harina de Boletus edulis///Bacillus cereus in Boletus edulis flour; risk: potential risk; category: fruits and vegetables",
+  "Class": "Information",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896782",
+  "Notes": "[RASFF #2026.11694; classification: information notification for follow-up; category: fruits and vegetables; notifId=896782] [claude-check 2027-01-01: pass; rasff auto-approve (official EU source, no public page to fetch)] [tier-guard: Bacillus cereus bare Bacillus cereus in low-moisture product (cereulide risk) is Tier 1; forced from Tier 2]"
+ },
+ {
   "Date": "2026-12-29",
   "Source": "RASFF (EU)",
   "Company": "Origin: China | Notifying: Netherlands",

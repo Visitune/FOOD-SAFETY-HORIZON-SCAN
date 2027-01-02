@@ -112,6 +112,22 @@
   "Notes": "intermarche les saverney, drapeau et universite [url-gate 2027-01-02: API fixed https://rappel.conso.gouv.fr/fiche-rappe... -> https://rappel.conso.gouv.fr/fiche-rappe...]"
  },
  {
+  "Date": "2026-12-30",
+  "Source": "FDA",
+  "Company": "Robert Giacomini Dairy, Inc.",
+  "Brand": "Point Reyes Farmstead Cheese Co.",
+  "Product": "Soft-Ripened Cheese",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Potential to be contaminated with Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "USA",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+  "Notes": "FDA listing HTML (Layer 1)"
+ },
+ {
   "Date": "2026-12-29",
   "Source": "RASFF (EU)",
   "Company": "Origin: China | Notifying: Netherlands",
@@ -158,6 +174,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/Interne",
   "Notes": "intermarche [url-gate 2027-01-02: API fixed https://rappel.conso.gouv.fr/fiche-rappe... -> https://rappel.conso.gouv.fr/fiche-rappe...]"
+ },
+ {
+  "Date": "2026-12-29",
+  "Source": "FDA",
+  "Company": "Novacab S.A.P.I. de C.V.",
+  "Brand": "Suspiros Cakes",
+  "Product": "Variety of cake products",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Potential to be contaminated with Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "USA",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+  "Notes": "FDA listing HTML (Layer 1)"
  },
  {
   "Date": "2026-12-28",
@@ -590,6 +622,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24468/Interne",
   "Notes": "ce cavac   marcy volailles [url-gate 2027-01-02: API fixed https://rappel.conso.gouv.fr/fiche-rappe... -> https://rappel.conso.gouv.fr/fiche-rappe...]"
+ },
+ {
+  "Date": "2026-12-24",
+  "Source": "CFIA",
+  "Company": "",
+  "Brand": "Le Fromage au Village brand, FreshFun Fantastic brand, and Fromagerie Taïga",
+  "Product": "Cheese Products",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Le Fromage au Village brand, FreshFun Fantastic brand, and Fromagerie Taïga brand cheese products recalled due to Listeria monocytogenes",
+  "Class": "Class 1",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0",
+  "Notes": "CFIA open-data NID=83051"
  },
  {
   "Date": "2026-12-23",
@@ -1392,6 +1440,22 @@
   "Notes": "tous les supermarchés lidl en france [url-gate 2027-01-02: API fixed https://rappel.conso.gouv.fr/fiche-rappe... -> https://rappel.conso.gouv.fr/fiche-rappe...]"
  },
  {
+  "Date": "2026-12-12",
+  "Source": "CFIA",
+  "Company": "",
+  "Brand": "La Leyenda",
+  "Product": "Sheep Cheese with Espelette Pepper",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "La Leyenda brand Sheep Cheese with Espelette Pepper recalled due to Listeria monocytogenes",
+  "Class": "Class 1",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/leyenda-brand-sheep-cheese-espelette-pepper-recalled-due-listeria-monocytogenes",
+  "Notes": "CFIA open-data NID=83110"
+ },
+ {
   "Date": "2026-12-11",
   "Source": "RASFF (EU)",
   "Company": "Origin: India | Notifying: Netherlands",
@@ -1470,6 +1534,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24376/Interne",
   "Notes": "auchan, e.leclerc, intermarché, système u [url-gate 2027-01-02: API fixed https://rappel.conso.gouv.fr/fiche-rappe... -> https://rappel.conso.gouv.fr/fiche-rappe...]"
+ },
+ {
+  "Date": "2026-12-11",
+  "Source": "CFIA",
+  "Company": "",
+  "Brand": "—",
+  "Product": "Coalho Cheese - Cut, No Skewers and Dadinho Coalho Cheese",
+  "Pathogen": "Staphylococcus enterotoxin",
+  "Reason": "Coalho Cheese - Cut, No Skewers and Dadinho Coalho Cheese recalled due to Staphylococcus aureus",
+  "Class": "Class 2",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
+  "Notes": "CFIA open-data NID=83099"
  },
  {
   "Date": "2026-12-10",
@@ -2750,6 +2830,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24175/Interne",
   "Notes": "e. leclerc hennebont [url-gate 2027-01-02: API fixed https://rappel.conso.gouv.fr/fiche-rappe... -> https://rappel.conso.gouv.fr/fiche-rappe...]"
+ },
+ {
+  "Date": "2026-11-25",
+  "Source": "CFIA",
+  "Company": "",
+  "Brand": "Casearia il Ghiottone",
+  "Product": "Burattina Fresh Stretched Curd Cheese with Cream",
+  "Pathogen": "Escherichia coli (generic)",
+  "Reason": "Casearia il Ghiottone brand Burattina Fresh Stretched Curd Cheese with Cream recalled due to generic E. coli",
+  "Class": "Class 2",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/casearia-il-ghiottone-brand-burattina-fresh-stretched-curd-cheese-cream-recalled-due",
+  "Notes": "CFIA open-data NID=82999 [tier-guard: Escherichia coli (generic) is always Tier 1; forced from Tier 2]"
  },
  {
   "Date": "2026-11-24",

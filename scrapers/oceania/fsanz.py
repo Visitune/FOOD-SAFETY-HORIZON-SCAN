@@ -270,7 +270,14 @@ class FSANZScraper(BaseScraper):
             return None
 
         soup = BeautifulSoup(r.text, "html.parser")
-        body_text = soup.get_text(" ", strip=True)
+        # Main content only: the site menu names Listeria and Salmonella on
+        # every page, which labelled allergen recalls as pathogen recalls.
+        content = soup.find("main") or soup.find("article")
+        if content is None:
+            for tag in soup.find_all(["nav", "header", "footer", "aside"]):
+                tag.decompose()
+            content = soup
+        body_text = content.get_text(" ", strip=True)
 
         # Hazard gate first (cheap pre-filter; avoids parsing date on
         # pages that clearly have no relevant hazard).
@@ -304,6 +311,7 @@ class FSANZScraper(BaseScraper):
 
         # FSANZ recall-alert titles follow "Company - Product" almost
         # universally. Use the first " - " as the split.
+        title = re.sub(r"^\s*updated\s+[\d./-]+\s*\|\s*", "", title, flags=re.I)
         if " - " in title:
             company, product = title.split(" - ", 1)
         else:
@@ -311,17 +319,16 @@ class FSANZScraper(BaseScraper):
         company = company.strip()[:200]
         product = product.strip()[:400]
 
-        # Pathogen: try the structured "Problem:" section first, then
-        # the title, then the whole body text. The Problem section is
-        # short and explicit ("This recall is due to the potential
+        # Pathogen: the structured "Problem:" section decides when present.
+        # Without it, fall back to the title, then the main content.
+        # The Problem section is short and explicit ("This recall is due to the potential
         # presence of toxin (cereulide) contamination, …") so it's the
         # cleanest source when present.
         problem_text = self._extract_section(soup, "Problem")
-        pathogen = (
-            _extract_pathogen(problem_text)
-            or _extract_pathogen(title)
-            or _extract_pathogen(body_text)
-        )
+        if problem_text:
+            pathogen = _extract_pathogen(problem_text)
+        else:
+            pathogen = _extract_pathogen(title) or _extract_pathogen(body_text)
         if not pathogen:
             stats["no_hazard"] += 1
             return None

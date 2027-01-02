@@ -2161,6 +2161,16 @@ def _hazard_is_stated(row: Dict[str, Any]) -> bool:
     return bool(words) and len(words[0]) >= 5 and words[0][:8] in reason
 
 
+def _answers_a_browser(url: str) -> bool:
+    """FDA and other Akamai hosts answer 404 to plain scripts: ask again
+    the way a browser would before holding the row."""
+    from scrapers._akamai_fetch import fetch_via_curl_cffi, is_akamai_host
+    if not is_akamai_host(url):
+        return False
+    response = fetch_via_curl_cffi(url, timeout=30)
+    return response is not None and response.status_code == 200
+
+
 def publish_by_rules(
     validated: List[Dict[str, Any]],
     approved: List[Dict[str, Any]],
@@ -2187,7 +2197,9 @@ def publish_by_rules(
                     row["Pathogen"], row["Status"] = name, STATUS_PENDING
                     status = STATUS_PENDING
                     break
-        if (status in ("", STATUS_PENDING) and check.get("ok")
+        link_ok = check.get("ok") or (status in ("", STATUS_PENDING)
+                                      and _answers_a_browser(row.get("URL") or ""))
+        if (status in ("", STATUS_PENDING) and link_ok
                 and is_in_scope(row.get("Pathogen", ""))
                 and _hazard_is_stated(row)):
             ready.append(row)

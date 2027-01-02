@@ -874,7 +874,11 @@ def _call_gemini_grounded(prompt: str, system: str,
     last_error: Optional[Exception] = None
     for api_key in keys:
         try:
-            client = genai.Client(api_key=api_key)
+            # google-genai 3.x: system_instruction is refused on API v1.
+            client = genai.Client(
+                api_key=api_key,
+                http_options=types.HttpOptions(api_version="v1beta"),
+            )
 
             config = types.GenerateContentConfig(
                 system_instruction=system if system else None,
@@ -1596,12 +1600,29 @@ def main() -> int:
         # as a safety net against a single bad Gemini call wiping a row.
         # pending_gap*/pending_enrichment rows are excluded automatically
         # (NON_PROMOTABLE_STATUSES) until their own state machine clears.
+        # A row Gemini never examined (quota, API error) is not a rejection:
+        # leave it untouched, neither promoted nor stamped.
+        unreached = {
+            j for j, why in rejected_flags.items()
+            if "gemini parse error" in why or "(gemini unreached)" in why
+        }
+        reviewed = [r for j, r in enumerate(alive_rows) if j not in unreached]
+        reviewed_flags = {
+            new_j: rejected_flags[j]
+            for new_j, j in enumerate(
+                j for j in range(len(alive_rows)) if j not in unreached)
+            if j in rejected_flags
+        }
         new_approved, kept_in_pending, archived_rejected = promote_approved(
-            pending=alive_rows,
+            pending=reviewed,
             approved_existing=approved,
-            rejected_flags=rejected_flags,
+            rejected_flags=reviewed_flags,
             archive_immediately=False,
         )
+        kept_in_pending += [alive_rows[j] for j in sorted(unreached)]
+        if unreached:
+            log.warning("Gate: %d rows not examined by Gemini, left as they were",
+                        len(unreached))
         if archived_rejected:
             log.info("2-strike safety net evicted %d row(s) to Rejected",
                       len(archived_rejected))

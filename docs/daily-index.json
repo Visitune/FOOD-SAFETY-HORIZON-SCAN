@@ -45,6 +45,29 @@
         "North America": 1
       },
       "generated": "2026-12-26T11:25:55Z"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "daily/2026-12-18.html",
+      "total": 4,
+      "tier1": 3,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 3,
+        "Africa": 1
+      },
+      "generated": "2027-01-02T08:27:10Z"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "daily/2026-12-04.html",
+      "total": 5,
+      "tier1": 4,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 5
+      },
+      "generated": "2027-01-02T08:27:10Z"
     }
   ]
 }

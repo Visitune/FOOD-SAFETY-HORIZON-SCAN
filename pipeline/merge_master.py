@@ -2132,30 +2132,72 @@ def append_news_to_xlsx(
 
 
 
-# =========================================================================
-# CLI entry point — run by the hourly merge-master workflow.
-#
-# AUDIT 2026-04-29 — promotion semantics tightened:
-#   The hourly CLI used to call promote_approved() with rejected_flags driven
-#   only by review/url_validator (HTTP HEAD/GET reachability). That meant
-#   ANY row with a 200-returning URL was promoted to Recalls — including
-#   hallucinated RappelConso fiches (e.g. /fiche-rappel/22180/Interne) that
-#   render a soft-200 page even when the fiche ID doesn't exist. This let
-#   ~7 hallucinated Gemini gap-finder rows leak from the 07:34 Exa run into
-#   Recalls before the once-daily 07:00 Gemini URL gate could catch them.
-#
-#   New rule (per George 2026-04-29):
-#     "Only data from URL Gemini followed by Claude check must be allowed
-#      1 or two times per day."
-#
-#   The hourly CLI is now a JANITOR ONLY — it cleans malformed URLs from
-#   Pending and removes Pending rows whose URL has been confirmed dead,
-#   but it NEVER promotes to Recalls. Promotion happens exclusively via:
-#     1. pipeline/url_gate_gemini.py     (07:00 Athens — Gemini URL gate)
-#     2. pipeline/claude_check.py        (07:45 Athens — Claude content check)
-#
-#   To override (e.g. backfill, manual catch-up), set MERGE_MASTER_PROMOTE=1.
-# =========================================================================
+# ---------------------------------------------------------------------------
+# Publication by fixed rules (no AI model, no API key)
+# ---------------------------------------------------------------------------
+_REASON_PATHOGENS = (
+    (r"listeria", "Listeria monocytogenes"),
+    (r"salmonell", "Salmonella"),
+    (r"\bstec\b|shiga|escherichia coli|e\. ?coli", "E. coli (STEC)"),
+    (r"botuli", "Clostridium botulinum"),
+)
+
+
+def _hazard_is_stated(row: Dict[str, Any]) -> bool:
+    """True when the row's hazard comes from the source, not from guesswork.
+
+    RappelConso has an official hazard field. Elsewhere the Reason text must
+    name the pathogen: some scrapers read it off unrelated page text (FSANZ
+    allergen recalls arrived labelled "Listeria").
+    """
+    if str(row.get("Source") or "").startswith("RappelConso"):
+        return True
+    pathogen = str(row.get("Pathogen") or "").lower()
+    reason = str(row.get("Reason") or "").lower()
+    for pattern, _ in _REASON_PATHOGENS:
+        if re.search(pattern, pathogen):
+            return bool(re.search(pattern, reason))
+    words = pathogen.split()
+    return bool(words) and len(words[0]) >= 5 and words[0][:8] in reason
+
+
+def publish_by_rules(
+    validated: List[Dict[str, Any]],
+    approved: List[Dict[str, Any]],
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    """Return (rows to publish, rows left in Pending).
+
+    A row is published when its status is plain "pending", its link answered
+    and its pathogen is in scope. A row missing its pathogen gets it from the
+    Reason text when that text names one. Any other row stays in Pending,
+    untouched: a failed check is never a rejection here.
+    """
+    from pipeline._pathogen_scope import is_empty_pathogen, is_in_scope
+
+    ready: List[Dict[str, Any]] = []
+    held: List[Dict[str, Any]] = []
+    for row in validated:
+        check = row.pop("_url_check", {})
+        status = (row.get("Status") or "").strip()
+        if (status == STATUS_PENDING_ENRICHMENT
+                and is_empty_pathogen(row.get("Pathogen", ""))):
+            reason = str(row.get("Reason") or "").lower()
+            for pattern, name in _REASON_PATHOGENS:
+                if re.search(pattern, reason):
+                    row["Pathogen"], row["Status"] = name, STATUS_PENDING
+                    status = STATUS_PENDING
+                    break
+        if (status in ("", STATUS_PENDING) and check.get("ok")
+                and is_in_scope(row.get("Pathogen", ""))
+                and _hazard_is_stated(row)):
+            ready.append(row)
+        else:
+            held.append(row)
+
+    new_approved, kept, _ = promote_approved(ready, approved, {})
+    return new_approved, kept + held
+
+
 if __name__ == "__main__":
     import sys, os
     logging.basicConfig(
@@ -2178,97 +2220,13 @@ if __name__ == "__main__":
         log.info("No Pending rows — nothing to do.")
         sys.exit(0)
 
-    # ── URL reachability check (cheap janitor pass) ─────────────────────
-    # We still validate URLs at every hourly run so dead URLs can be
-    # marked rejected in Pending. We do NOT use the result to drive
-    # promotion — that would re-create the leak this CLI is here to
-    # prevent.
     from review.url_validator import validate_all
-    log.info("Validating %d Pending URLs (janitor pass — no promotion)...",
-             len(pending))
+    log.info("Validating %d Pending URLs...", len(pending))
     validated = validate_all(pending, max_workers=5)
 
-    # Mark broken-URL rows as rejected so they don't promote later.
-    # Anything that's currently 'pending' AND has a confirmed bad URL
-    # gets stamped REJECTED so the next gate pass skips it.
-    rejected_flags = {}
-    for idx, row in enumerate(validated):
-        check = row.get("_url_check", {})
-        # Only reject if the URL check says it's BROKEN. Reachable URLs
-        # stay 'pending' until the URL gate validates them properly.
-        if not check.get("ok", False):
-            rejected_flags[idx] = check.get("reason", "URL check failed")
-
-    # Strip the runtime _url_check field before persisting
-    clean_pending = [{k: v for k, v in row.items() if k != "_url_check"}
-                     for row in validated]
-
-    # ── Cleanup orphan rejected rows (audit 2026-05-05) ─────────────────
-    # Physically delete Pending rows that are already rejected and either:
-    #   (a) have RejectedBy with 2+ different reviewers (counter triggered)
-    #   (b) are older than 24h (orphaned from before the counter existed)
-    # Runs every cycle so the Pending sheet doesn't accumulate stale
-    # rejections forever.
-    clean_pending, n_cleaned = cleanup_orphan_rejected(clean_pending)
-    if n_cleaned > 0:
-        log.info("Cleanup: physically deleted %d orphan rejected rows", n_cleaned)
-        # Re-index rejected_flags after deletion: any flag pointing at a now-
-        # deleted index is stale, but since we iterated by index BEFORE
-        # the cleanup, the flags still match positions in `validated`. After
-        # cleanup, `clean_pending` has fewer entries — rejected_flags must
-        # be remapped or cleared. Simplest safe choice: clear it. The next
-        # url-validator run will re-flag any remaining broken URLs.
-        rejected_flags = {}
-
-    # ── Promotion gate ──────────────────────────────────────────────────
-    # OFF by default — only the once-daily Gemini URL gate (07:00) and
-    # Claude check (07:45) workflows are permitted to promote rows to
-    # Recalls. The hourly CLI just stamps rejections and exits.
-    promote_enabled = os.environ.get("MERGE_MASTER_PROMOTE", "").strip() in (
-        "1", "true", "yes")
-
+    new_approved, remaining = publish_by_rules(validated, approved)
+    final_approved = sort_rows(approved + new_approved)
     archived_rejected: List[Dict[str, Any]] = []
-    if promote_enabled:
-        log.info("MERGE_MASTER_PROMOTE=1 — promotion ENABLED for this run "
-                 "(use only for backfill/manual catch-up)")
-        new_approved, remaining, archived_rejected = promote_approved(
-            clean_pending, approved, rejected_flags,
-        )
-        if new_approved:
-            log.info("Promoted %d rows Pending → Recalls", len(new_approved))
-            final_approved = sort_rows(approved + new_approved)
-        else:
-            log.info("No rows promoted this run.")
-            final_approved = sort_rows(approved)
-    else:
-        log.info("Janitor mode (default): NOT promoting. Only the daily "
-                 "Gemini URL gate + Claude check are allowed to advance "
-                 "rows from Pending → Recalls.")
-        # We still update Pending with rejection stamps for broken URLs.
-        # Walk clean_pending; for any idx in rejected_flags, copy the
-        # rejection note onto the row so the next gate pass skips it.
-        # Audit 2026-05-08: when 2nd reviewer rejection lands here in
-        # janitor mode, archive the row to Rejected sheet AND drop it
-        # from remaining (was previously left orphaned for cleanup_orphan
-        # to find on next run — now handled atomically).
-        archive_ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        survivors: List[Dict[str, Any]] = []
-        for idx, row in enumerate(clean_pending):
-            if idx in rejected_flags and row.get("Status") != STATUS_REJECTED:
-                reason = rejected_flags[idx]
-                should_delete, _ = mark_rejected_with_counter(row, reason)
-                if should_delete:
-                    row["RejectedAt"] = archive_ts
-                    archived_rejected.append(row)
-                    continue
-            survivors.append(row)
-        new_approved = []
-        remaining = survivors
-        final_approved = sort_rows(approved)
-        if rejected_flags:
-            log.info("Marked %d Pending row(s) as rejected; archived %d to "
-                     "Rejected sheet (2nd-reviewer)",
-                     len(rejected_flags), len(archived_rejected))
 
     save_xlsx_with_pending(final_approved, sort_rows(remaining), XLSX,
                            newly_rejected_rows=archived_rejected)

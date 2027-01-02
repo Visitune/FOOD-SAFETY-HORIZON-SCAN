@@ -49,7 +49,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run merge_master (Pending → Recalls)
+      - name: Publish Pending rows that pass the fixed rules
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GIT_USER_EMAIL: "fsis-bot@visipilot.com"
@@ -61,7 +61,7 @@ jobs:
         run: |
           git config --local user.email "fsis-bot@visipilot.com"
           git config --local user.name  "VisiPilot Intelligence System"
-          git add docs/data/recalls.xlsx docs/data/recalls.json || true
+          git add docs/data docs/daily docs/daily-index.json || true
           if git diff --staged --quiet; then
             echo "No merge changes this hour."
             exit 0
@@ -91,7 +91,7 @@ jobs:
                        mirror_json_from_xlsx(Path('docs/data/recalls.xlsx'), \
                                               Path('docs/data/recalls.json'))" \
               || echo "(json regen warning; continuing)"
-            git add docs/data/recalls.xlsx docs/data/recalls.json || true
+            git add docs/data docs/daily docs/daily-index.json || true
             if ! git diff --staged --quiet; then
               git commit -m "$COMMIT_MSG (retry $attempt, row-merged)"
             fi

@@ -377,6 +377,12 @@ class RappelConsoScraper(BaseScraper):
         "date_publication",
         "date_de_publication_du_rappel",
     )
+    # Top-level categories of the V2 datasets other than "alimentation".
+    NON_FOOD_CATEGORIES = frozenset({
+        "appareils électriques, outils", "automobiles et moyens de déplacement",
+        "autres", "bébés-enfants (hors alimentaire)", "equipements de communication",
+        "hygiène-beauté", "maison-habitat", "sports-loisirs", "vêtements, mode, epi",
+    })
     CATEGORY_FIELDS = (
         "categorie_de_produit",
         "categorie_produit",
@@ -687,15 +693,10 @@ class RappelConsoScraper(BaseScraper):
                     skipped_by_date += 1
                     continue
 
-                # Audit 2026-05-06: removed the legacy V1 filter
-                #   if cat and "alimentation" not in cat.lower(): continue
-                # which dropped every V2 row. V2 categories are "Viandes",
-                # "Plats préparés et snacks", "Aliments diététiques et
-                # nutrition", etc. — never "Alimentation". The V2 datasets
-                # are food-only by definition, so no filter needed here.
+                # The V2 datasets also hold cars, toys, appliances: keep food only.
                 cat, _ = self._first(rec, self.CATEGORY_FIELDS)
-                # cat is now collected for downstream use only (Notes
-                # enrichment, fallback Product) — not as a filter.
+                if cat.strip().lower() in self.NON_FOOD_CATEGORIES:
+                    continue
 
                 reason, reason_field = self._first(rec, self.REASON_FIELDS)
                 risks, risks_field = self._first(rec, self.RISKS_FIELDS)

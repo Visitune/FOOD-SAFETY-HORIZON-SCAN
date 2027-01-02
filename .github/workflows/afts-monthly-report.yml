@@ -57,6 +57,11 @@ jobs:
       - name: Athens-time guard
         id: guard
         run: |
+          # GitHub cron is often hours late: a scheduled run must never be skipped on the clock.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           HOUR=$(TZ=Europe/Athens date +%H)
           echo "athens_hour=$HOUR"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
